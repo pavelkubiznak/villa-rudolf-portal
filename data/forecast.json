@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-11-30T05:15:18.556Z",
+ "generatedAt": "2026-11-30T15:15:18.135Z",
  "source": "yr.no / MET Norway",
  "dates": [
   "2026-11-30",
@@ -22,9 +22,9 @@
    "daily": {
     "2026-11-30": {
      "max": -3,
-     "min": -5,
+     "min": -4,
      "precip": 0,
-     "windKmh": 18,
+     "windKmh": 15,
      "cat": "cloudy",
      "thunder": false
     },
@@ -38,58 +38,58 @@
     },
     "2026-12-02": {
      "max": -3,
-     "min": -11,
+     "min": -10,
      "precip": 0,
      "windKmh": 14,
      "cat": "clear",
      "thunder": false
     },
     "2026-12-03": {
-     "max": 2,
-     "min": -7,
-     "precip": 0.2,
-     "windKmh": 3,
-     "cat": "fair",
+     "max": 0,
+     "min": -6,
+     "precip": 0.9,
+     "windKmh": 5,
+     "cat": "showers",
      "thunder": false
     },
     "2026-12-04": {
-     "max": 3,
-     "min": -5,
-     "precip": 0,
-     "windKmh": 5,
-     "cat": "fair",
-     "thunder": false
-    },
-    "2026-12-05": {
-     "max": 0,
+     "max": 1,
      "min": -5,
      "precip": 0,
      "windKmh": 3,
      "cat": "partly",
      "thunder": false
     },
-    "2026-12-06": {
+    "2026-12-05": {
      "max": -1,
-     "min": -5,
+     "min": -3,
      "precip": 0,
-     "windKmh": 5,
-     "cat": "partly",
+     "windKmh": 7,
+     "cat": "cloudy",
+     "thunder": false
+    },
+    "2026-12-06": {
+     "max": 0,
+     "min": -4,
+     "precip": 0,
+     "windKmh": 6,
+     "cat": "cloudy",
      "thunder": false
     },
     "2026-12-07": {
      "max": 0,
-     "min": -3,
-     "precip": 0,
-     "windKmh": 5,
-     "cat": "cloudy",
+     "min": -2,
+     "precip": 1.8,
+     "windKmh": 6,
+     "cat": "snow",
      "thunder": false
     },
     "2026-12-08": {
-     "max": -1,
+     "max": 0,
      "min": -2,
-     "precip": 0.2,
-     "windKmh": 4,
-     "cat": "cloudy",
+     "precip": 0.8,
+     "windKmh": 9,
+     "cat": "snow",
      "thunder": false
     }
    }
@@ -103,9 +103,9 @@
    "daily": {
     "2026-11-30": {
      "max": -9,
-     "min": -11,
+     "min": -10,
      "precip": 0,
-     "windKmh": 15,
+     "windKmh": 12,
      "cat": "fog",
      "thunder": false
     },
@@ -113,64 +113,64 @@
      "max": -8,
      "min": -16,
      "precip": 0,
-     "windKmh": 13,
+     "windKmh": 12,
      "cat": "clear",
      "thunder": false
     },
     "2026-12-02": {
      "max": -5,
-     "min": -17,
+     "min": -16,
      "precip": 0,
-     "windKmh": 12,
+     "windKmh": 11,
      "cat": "clear",
      "thunder": false
     },
     "2026-12-03": {
-     "max": 0,
-     "min": -8,
-     "precip": 0.2,
+     "max": -1,
+     "min": -6,
+     "precip": 0.8,
+     "windKmh": 6,
+     "cat": "showers",
+     "thunder": false
+    },
+    "2026-12-04": {
+     "max": -2,
+     "min": -10,
+     "precip": 0,
+     "windKmh": 5,
+     "cat": "cloudy",
+     "thunder": false
+    },
+    "2026-12-05": {
+     "max": -5,
+     "min": -9,
+     "precip": 0,
      "windKmh": 5,
      "cat": "partly",
      "thunder": false
     },
-    "2026-12-04": {
-     "max": -1,
-     "min": -9,
-     "precip": 0,
-     "windKmh": 4,
-     "cat": "fair",
-     "thunder": false
-    },
-    "2026-12-05": {
-     "max": -4,
-     "min": -11,
-     "precip": 0,
-     "windKmh": 2,
-     "cat": "cloudy",
-     "thunder": false
-    },
     "2026-12-06": {
-     "max": -1,
-     "min": -10,
-     "precip": 0,
-     "windKmh": 5,
-     "cat": "clear",
+     "max": -3,
+     "min": -9,
+     "precip": 0.1,
+     "windKmh": 6,
+     "cat": "partly",
      "thunder": false
     },
     "2026-12-07": {
      "max": -4,
-     "min": -9,
-     "precip": 0,
+     "min": -7,
+     "precip": 1.8,
      "windKmh": 5,
-     "cat": "cloudy",
+     "cat": "snow",
      "thunder": false
     },
     "2026-12-08": {
-     "max": -6,
-     "min": -8,
-     "precip": 0.1,
-     "windKmh": 4,
-     "cat": "cloudy",
+     "max": -5,
+     "min": -7,
+     "precip": 0.6,
+     "windKmh": 5,
+     "cat": "snow",
      "thunder": false
     }
    }
@@ -183,15 +183,15 @@
    },
    "daily": {
     "2026-11-30": {
-     "max": -2,
-     "min": -5,
+     "max": -3,
+     "min": -4,
      "precip": 0,
-     "windKmh": 23,
+     "windKmh": 21,
      "cat": "cloudy",
      "thunder": false
     },
     "2026-12-01": {
-     "max": -3,
+     "max": -4,
      "min": -9,
      "precip": 0,
      "windKmh": 19,
@@ -207,51 +207,51 @@
      "thunder": false
     },
     "2026-12-03": {
-     "max": 2,
-     "min": -7,
-     "precip": 0.2,
-     "windKmh": 4,
-     "cat": "fair",
+     "max": 0,
+     "min": -6,
+     "precip": 1,
+     "windKmh": 7,
+     "cat": "showers",
      "thunder": false
     },
     "2026-12-04": {
-     "max": 3,
-     "min": -4,
+     "max": 1,
+     "min": -6,
      "precip": 0,
-     "windKmh": 9,
-     "cat": "fair",
+     "windKmh": 3,
+     "cat": "partly",
      "thunder": false
     },
     "2026-12-05": {
-     "max": 1,
+     "max": -1,
      "min": -3,
      "precip": 0,
-     "windKmh": 5,
+     "windKmh": 8,
      "cat": "cloudy",
      "thunder": false
     },
     "2026-12-06": {
-     "max": -1,
-     "min": -5,
+     "max": 0,
+     "min": -4,
      "precip": 0,
-     "windKmh": 6,
-     "cat": "partly",
+     "windKmh": 8,
+     "cat": "cloudy",
      "thunder": false
     },
     "2026-12-07": {
      "max": 0,
-     "min": -3,
-     "precip": 0,
+     "min": -2,
+     "precip": 1.5,
      "windKmh": 6,
-     "cat": "partly",
+     "cat": "snow",
      "thunder": false
     },
     "2026-12-08": {
      "max": 0,
      "min": -2,
-     "precip": 0.2,
-     "windKmh": 5,
-     "cat": "cloudy",
+     "precip": 0.9,
+     "windKmh": 10,
+     "cat": "snow",
      "thunder": false
     }
    }
@@ -265,9 +265,9 @@
    "daily": {
     "2026-11-30": {
      "max": -3,
-     "min": -5,
+     "min": -4,
      "precip": 0,
-     "windKmh": 18,
+     "windKmh": 15,
      "cat": "cloudy",
      "thunder": false
     },
@@ -281,58 +281,58 @@
     },
     "2026-12-02": {
      "max": -3,
-     "min": -11,
+     "min": -10,
      "precip": 0,
      "windKmh": 14,
      "cat": "clear",
      "thunder": false
     },
     "2026-12-03": {
-     "max": 2,
-     "min": -7,
-     "precip": 0.2,
-     "windKmh": 3,
-     "cat": "fair",
+     "max": 0,
+     "min": -6,
+     "precip": 0.9,
+     "windKmh": 5,
+     "cat": "showers",
      "thunder": false
     },
     "2026-12-04": {
-     "max": 3,
-     "min": -5,
-     "precip": 0,
-     "windKmh": 5,
-     "cat": "fair",
-     "thunder": false
-    },
-    "2026-12-05": {
-     "max": 0,
+     "max": 1,
      "min": -5,
      "precip": 0,
      "windKmh": 3,
      "cat": "partly",
      "thunder": false
     },
-    "2026-12-06": {
+    "2026-12-05": {
      "max": -1,
-     "min": -5,
+     "min": -3,
      "precip": 0,
-     "windKmh": 5,
-     "cat": "partly",
+     "windKmh": 7,
+     "cat": "cloudy",
+     "thunder": false
+    },
+    "2026-12-06": {
+     "max": 0,
+     "min": -4,
+     "precip": 0,
+     "windKmh": 6,
+     "cat": "cloudy",
      "thunder": false
     },
     "2026-12-07": {
      "max": 0,
-     "min": -3,
-     "precip": 0,
-     "windKmh": 5,
-     "cat": "cloudy",
+     "min": -2,
+     "precip": 1.8,
+     "windKmh": 6,
+     "cat": "snow",
      "thunder": false
     },
     "2026-12-08": {
-     "max": -1,
+     "max": 0,
      "min": -2,
-     "precip": 0.2,
-     "windKmh": 4,
-     "cat": "cloudy",
+     "precip": 0.8,
+     "windKmh": 9,
+     "cat": "snow",
      "thunder": false
     }
    }
@@ -346,9 +346,9 @@
    "daily": {
     "2026-11-30": {
      "max": -3,
-     "min": -5,
+     "min": -4,
      "precip": 0,
-     "windKmh": 18,
+     "windKmh": 15,
      "cat": "cloudy",
      "thunder": false
     },
@@ -362,58 +362,58 @@
     },
     "2026-12-02": {
      "max": -3,
-     "min": -11,
+     "min": -10,
      "precip": 0,
      "windKmh": 14,
      "cat": "clear",
      "thunder": false
     },
     "2026-12-03": {
-     "max": 2,
-     "min": -7,
-     "precip": 0.2,
-     "windKmh": 3,
-     "cat": "fair",
+     "max": 0,
+     "min": -6,
+     "precip": 0.9,
+     "windKmh": 5,
+     "cat": "showers",
      "thunder": false
     },
     "2026-12-04": {
-     "max": 3,
-     "min": -5,
-     "precip": 0,
-     "windKmh": 5,
-     "cat": "fair",
-     "thunder": false
-    },
-    "2026-12-05": {
-     "max": 0,
+     "max": 1,
      "min": -5,
      "precip": 0,
      "windKmh": 3,
      "cat": "partly",
      "thunder": false
     },
-    "2026-12-06": {
+    "2026-12-05": {
      "max": -1,
-     "min": -5,
+     "min": -3,
      "precip": 0,
-     "windKmh": 5,
-     "cat": "partly",
+     "windKmh": 7,
+     "cat": "cloudy",
+     "thunder": false
+    },
+    "2026-12-06": {
+     "max": 0,
+     "min": -4,
+     "precip": 0,
+     "windKmh": 6,
+     "cat": "cloudy",
      "thunder": false
     },
     "2026-12-07": {
      "max": 0,
-     "min": -3,
-     "precip": 0,
-     "windKmh": 5,
-     "cat": "cloudy",
+     "min": -2,
+     "precip": 1.8,
+     "windKmh": 6,
+     "cat": "snow",
      "thunder": false
     },
     "2026-12-08": {
-     "max": -1,
+     "max": 0,
      "min": -2,
-     "precip": 0.2,
-     "windKmh": 4,
-     "cat": "cloudy",
+     "precip": 0.8,
+     "windKmh": 9,
+     "cat": "snow",
      "thunder": false
     }
    }
@@ -426,75 +426,75 @@
    },
    "daily": {
     "2026-11-30": {
-     "max": -2,
-     "min": -5,
+     "max": -3,
+     "min": -4,
      "precip": 0,
-     "windKmh": 17,
+     "windKmh": 14,
      "cat": "cloudy",
      "thunder": false
     },
     "2026-12-01": {
-     "max": -3,
+     "max": -4,
      "min": -9,
      "precip": 0,
-     "windKmh": 12,
+     "windKmh": 13,
      "cat": "clear",
      "thunder": false
     },
     "2026-12-02": {
      "max": -3,
-     "min": -10,
+     "min": -9,
      "precip": 0,
      "windKmh": 8,
      "cat": "clear",
      "thunder": false
     },
     "2026-12-03": {
-     "max": 2,
-     "min": -6,
-     "precip": 0.1,
-     "windKmh": 3,
-     "cat": "partly",
+     "max": 1,
+     "min": -5,
+     "precip": 0.8,
+     "windKmh": 5,
+     "cat": "showers",
      "thunder": false
     },
     "2026-12-04": {
-     "max": 2,
+     "max": 1,
      "min": -4,
      "precip": 0,
-     "windKmh": 2,
-     "cat": "fair",
+     "windKmh": 3,
+     "cat": "partly",
      "thunder": false
     },
     "2026-12-05": {
      "max": -1,
-     "min": -6,
+     "min": -3,
      "precip": 0,
-     "windKmh": 3,
-     "cat": "partly",
+     "windKmh": 4,
+     "cat": "cloudy",
      "thunder": false
     },
     "2026-12-06": {
-     "max": -1,
-     "min": -5,
+     "max": 0,
+     "min": -4,
      "precip": 0,
-     "windKmh": 5,
-     "cat": "partly",
+     "windKmh": 8,
+     "cat": "cloudy",
      "thunder": false
     },
     "2026-12-07": {
      "max": 0,
-     "min": -3,
-     "precip": 0,
-     "windKmh": 6,
-     "cat": "cloudy",
+     "min": -2,
+     "precip": 2.1,
+     "windKmh": 5,
+     "cat": "snow",
      "thunder": false
     },
     "2026-12-08": {
-     "max": -1,
-     "min": -2,
-     "precip": 0,
+     "max": 0,
+     "min": -1,
+     "precip": 0.6,
      "windKmh": 4,
-     "cat": "cloudy",
+     "cat": "showers",
      "thunder": false
     }
    }
@@ -507,10 +507,10 @@
    },
    "daily": {
     "2026-11-30": {
-     "max": -2,
+     "max": -3,
      "min": -5,
      "precip": 0,
-     "windKmh": 19,
+     "windKmh": 15,
      "cat": "cloudy",
      "thunder": false
     },
@@ -518,51 +518,35 @@
      "max": -1,
      "min": -9,
      "precip": 0,
-     "windKmh": 16,
+     "windKmh": 15,
      "cat": "clear",
      "thunder": false
     },
     "2026-12-02": {
      "max": 3,
-     "min": -10,
+     "min": -9,
      "precip": 0,
      "windKmh": 14,
      "cat": "clear",
      "thunder": false
     },
     "2026-12-03": {
-     "max": 4,
+     "max": 3,
      "min": -2,
-     "precip": 0.5,
-     "windKmh": 5,
+     "precip": 0.9,
+     "windKmh": 6,
      "cat": "showers",
      "thunder": false
     },
     "2026-12-04": {
      "max": 2,
-     "min": -4,
+     "min": -3,
      "precip": 0,
-     "windKmh": 3,
-     "cat": "partly",
-     "thunder": false
-    },
-    "2026-12-05": {
-     "max": 0,
-     "min": -4,
-     "precip": 0,
-     "windKmh": 3,
+     "windKmh": 5,
      "cat": "cloudy",
      "thunder": false
     },
-    "2026-12-06": {
-     "max": 3,
-     "min": -5,
-     "precip": 0,
-     "windKmh": 5,
-     "cat": "clear",
-     "thunder": false
-    },
-    "2026-12-07": {
+    "2026-12-05": {
      "max": 1,
      "min": -3,
      "precip": 0,
@@ -570,12 +554,28 @@
      "cat": "cloudy",
      "thunder": false
     },
-    "2026-12-08": {
-     "max": -1,
-     "min": -2,
+    "2026-12-06": {
+     "max": 3,
+     "min": -3,
      "precip": 0.2,
      "windKmh": 6,
-     "cat": "cloudy",
+     "cat": "partly",
+     "thunder": false
+    },
+    "2026-12-07": {
+     "max": 2,
+     "min": -2,
+     "precip": 0.8,
+     "windKmh": 5,
+     "cat": "snow",
+     "thunder": false
+    },
+    "2026-12-08": {
+     "max": 1,
+     "min": -3,
+     "precip": 0.7,
+     "windKmh": 5,
+     "cat": "snow",
      "thunder": false
     }
    }
@@ -591,72 +591,72 @@
      "max": -3,
      "min": -5,
      "precip": 0,
-     "windKmh": 21,
+     "windKmh": 15,
      "cat": "fog",
      "thunder": false
     },
     "2026-12-01": {
-     "max": -1,
+     "max": -2,
      "min": -10,
+     "precip": 0,
+     "windKmh": 13,
+     "cat": "partly",
+     "thunder": false
+    },
+    "2026-12-02": {
+     "max": 1,
+     "min": -9,
      "precip": 0,
      "windKmh": 13,
      "cat": "clear",
      "thunder": false
     },
-    "2026-12-02": {
-     "max": 1,
-     "min": -10,
-     "precip": 0,
-     "windKmh": 12,
-     "cat": "clear",
-     "thunder": false
-    },
     "2026-12-03": {
-     "max": 5,
+     "max": 3,
      "min": -1,
-     "precip": 0.3,
-     "windKmh": 7,
-     "cat": "cloudy",
+     "precip": 0.7,
+     "windKmh": 10,
+     "cat": "showers",
      "thunder": false
     },
     "2026-12-04": {
-     "max": 4,
+     "max": 2,
      "min": -3,
      "precip": 0,
      "windKmh": 7,
-     "cat": "partly",
+     "cat": "cloudy",
      "thunder": false
     },
     "2026-12-05": {
-     "max": 2,
+     "max": 1,
      "min": -4,
      "precip": 0,
      "windKmh": 4,
-     "cat": "cloudy",
+     "cat": "partly",
      "thunder": false
     },
     "2026-12-06": {
-     "max": 4,
+     "max": 2,
      "min": -4,
-     "precip": 0,
-     "windKmh": 4,
-     "cat": "clear",
+     "precip": 0.2,
+     "windKmh": 6,
+     "cat": "cloudy",
      "thunder": false
     },
     "2026-12-07": {
-     "max": 2,
-     "min": -3,
-     "precip": 0,
-     "windKmh": 4,
-     "cat": "cloudy",
+     "max": 1,
+     "min": -1,
+     "precip": 2.3,
+     "windKmh": 5,
+     "cat": "snow",
      "thunder": false
     },
     "2026-12-08": {
-     "max": -1,
-     "min": -2,
-     "precip": 0.1,
-     "windKmh": 6,
-     "cat": "cloudy",
+     "max": 1,
+     "min": -1,
+     "precip": 0.5,
+     "windKmh": 5,
+     "cat": "showers",
      "thunder": false
     }
    }
@@ -669,18 +669,18 @@
    },
    "daily": {
     "2026-11-30": {
-     "max": -4,
+     "max": -5,
      "min": -6,
      "precip": 0,
-     "windKmh": 15,
+     "windKmh": 12,
      "cat": "fog",
      "thunder": false
     },
     "2026-12-01": {
-     "max": -3,
+     "max": -4,
      "min": -12,
      "precip": 0,
-     "windKmh": 13,
+     "windKmh": 12,
      "cat": "clear",
      "thunder": false
     },
@@ -688,56 +688,56 @@
      "max": 0,
      "min": -12,
      "precip": 0,
-     "windKmh": 12,
+     "windKmh": 11,
      "cat": "clear",
      "thunder": false
     },
     "2026-12-03": {
-     "max": 4,
-     "min": -3,
-     "precip": 0.2,
+     "max": 3,
+     "min": -2,
+     "precip": 0.8,
+     "windKmh": 6,
+     "cat": "showers",
+     "thunder": false
+    },
+    "2026-12-04": {
+     "max": 2,
+     "min": -6,
+     "precip": 0,
+     "windKmh": 5,
+     "cat": "cloudy",
+     "thunder": false
+    },
+    "2026-12-05": {
+     "max": 0,
+     "min": -5,
+     "precip": 0,
      "windKmh": 5,
      "cat": "partly",
      "thunder": false
     },
-    "2026-12-04": {
-     "max": 3,
-     "min": -5,
-     "precip": 0,
-     "windKmh": 4,
-     "cat": "fair",
-     "thunder": false
-    },
-    "2026-12-05": {
-     "max": 1,
-     "min": -7,
-     "precip": 0,
-     "windKmh": 2,
-     "cat": "cloudy",
-     "thunder": false
-    },
     "2026-12-06": {
-     "max": 3,
+     "max": 2,
      "min": -5,
-     "precip": 0,
-     "windKmh": 5,
-     "cat": "clear",
+     "precip": 0.1,
+     "windKmh": 6,
+     "cat": "partly",
      "thunder": false
     },
     "2026-12-07": {
      "max": 1,
-     "min": -4,
-     "precip": 0,
+     "min": -3,
+     "precip": 1.8,
      "windKmh": 5,
-     "cat": "cloudy",
+     "cat": "snow",
      "thunder": false
     },
     "2026-12-08": {
-     "max": -2,
-     "min": -4,
-     "precip": 0.1,
-     "windKmh": 4,
-     "cat": "cloudy",
+     "max": -1,
+     "min": -3,
+     "precip": 0.6,
+     "windKmh": 5,
+     "cat": "snow",
      "thunder": false
     }
    }
@@ -751,9 +751,9 @@
    "daily": {
     "2026-11-30": {
      "max": -3,
-     "min": -5,
+     "min": -4,
      "precip": 0,
-     "windKmh": 18,
+     "windKmh": 15,
      "cat": "cloudy",
      "thunder": false
     },
@@ -767,58 +767,58 @@
     },
     "2026-12-02": {
      "max": -3,
-     "min": -11,
+     "min": -10,
      "precip": 0,
      "windKmh": 14,
      "cat": "clear",
      "thunder": false
     },
     "2026-12-03": {
-     "max": 2,
-     "min": -7,
-     "precip": 0.2,
-     "windKmh": 3,
-     "cat": "fair",
+     "max": 0,
+     "min": -6,
+     "precip": 0.9,
+     "windKmh": 5,
+     "cat": "showers",
      "thunder": false
     },
     "2026-12-04": {
-     "max": 3,
-     "min": -5,
-     "precip": 0,
-     "windKmh": 5,
-     "cat": "fair",
-     "thunder": false
-    },
-    "2026-12-05": {
-     "max": 0,
+     "max": 1,
      "min": -5,
      "precip": 0,
      "windKmh": 3,
      "cat": "partly",
      "thunder": false
     },
-    "2026-12-06": {
+    "2026-12-05": {
      "max": -1,
-     "min": -5,
+     "min": -3,
      "precip": 0,
-     "windKmh": 5,
-     "cat": "partly",
+     "windKmh": 7,
+     "cat": "cloudy",
+     "thunder": false
+    },
+    "2026-12-06": {
+     "max": 0,
+     "min": -4,
+     "precip": 0,
+     "windKmh": 6,
+     "cat": "cloudy",
      "thunder": false
     },
     "2026-12-07": {
      "max": 0,
-     "min": -3,
-     "precip": 0,
-     "windKmh": 5,
-     "cat": "cloudy",
+     "min": -2,
+     "precip": 1.8,
+     "windKmh": 6,
+     "cat": "snow",
      "thunder": false
     },
     "2026-12-08": {
-     "max": -1,
+     "max": 0,
      "min": -2,
-     "precip": 0.2,
-     "windKmh": 4,
-     "cat": "cloudy",
+     "precip": 0.8,
+     "windKmh": 9,
+     "cat": "snow",
      "thunder": false
     }
    }
@@ -834,7 +834,7 @@
      "max": -2,
      "min": -4,
      "precip": 0,
-     "windKmh": 18,
+     "windKmh": 15,
      "cat": "cloudy",
      "thunder": false
     },
@@ -855,51 +855,51 @@
      "thunder": false
     },
     "2026-12-03": {
-     "max": 3,
-     "min": -6,
-     "precip": 0.2,
-     "windKmh": 3,
-     "cat": "fair",
+     "max": 1,
+     "min": -5,
+     "precip": 0.9,
+     "windKmh": 5,
+     "cat": "showers",
      "thunder": false
     },
     "2026-12-04": {
-     "max": 4,
-     "min": -4,
-     "precip": 0,
-     "windKmh": 5,
-     "cat": "fair",
-     "thunder": false
-    },
-    "2026-12-05": {
-     "max": 1,
+     "max": 2,
      "min": -4,
      "precip": 0,
      "windKmh": 3,
      "cat": "partly",
      "thunder": false
     },
-    "2026-12-06": {
+    "2026-12-05": {
      "max": 0,
-     "min": -5,
+     "min": -3,
      "precip": 0,
-     "windKmh": 5,
-     "cat": "partly",
+     "windKmh": 7,
+     "cat": "cloudy",
+     "thunder": false
+    },
+    "2026-12-06": {
+     "max": 1,
+     "min": -3,
+     "precip": 0,
+     "windKmh": 6,
+     "cat": "cloudy",
      "thunder": false
     },
     "2026-12-07": {
      "max": 1,
-     "min": -3,
-     "precip": 0,
-     "windKmh": 5,
-     "cat": "cloudy",
+     "min": -2,
+     "precip": 1.8,
+     "windKmh": 6,
+     "cat": "snow",
      "thunder": false
     },
     "2026-12-08": {
-     "max": 0,
-     "min": -2,
-     "precip": 0.2,
-     "windKmh": 4,
-     "cat": "cloudy",
+     "max": 1,
+     "min": -1,
+     "precip": 0.8,
+     "windKmh": 9,
+     "cat": "snow",
      "thunder": false
     }
    }
@@ -913,9 +913,9 @@
    "daily": {
     "2026-11-30": {
      "max": -3,
-     "min": -5,
+     "min": -4,
      "precip": 0,
-     "windKmh": 18,
+     "windKmh": 15,
      "cat": "cloudy",
      "thunder": false
     },
@@ -929,58 +929,58 @@
     },
     "2026-12-02": {
      "max": -3,
-     "min": -11,
+     "min": -10,
      "precip": 0,
      "windKmh": 14,
      "cat": "clear",
      "thunder": false
     },
     "2026-12-03": {
-     "max": 2,
-     "min": -7,
-     "precip": 0.2,
-     "windKmh": 3,
-     "cat": "fair",
+     "max": 0,
+     "min": -6,
+     "precip": 0.9,
+     "windKmh": 5,
+     "cat": "showers",
      "thunder": false
     },
     "2026-12-04": {
-     "max": 3,
-     "min": -5,
-     "precip": 0,
-     "windKmh": 5,
-     "cat": "fair",
-     "thunder": false
-    },
-    "2026-12-05": {
-     "max": 0,
+     "max": 1,
      "min": -5,
      "precip": 0,
      "windKmh": 3,
      "cat": "partly",
      "thunder": false
     },
-    "2026-12-06": {
+    "2026-12-05": {
      "max": -1,
-     "min": -5,
+     "min": -3,
      "precip": 0,
-     "windKmh": 5,
-     "cat": "partly",
+     "windKmh": 7,
+     "cat": "cloudy",
+     "thunder": false
+    },
+    "2026-12-06": {
+     "max": 0,
+     "min": -4,
+     "precip": 0,
+     "windKmh": 6,
+     "cat": "cloudy",
      "thunder": false
     },
     "2026-12-07": {
      "max": 0,
-     "min": -3,
-     "precip": 0,
-     "windKmh": 5,
-     "cat": "cloudy",
+     "min": -2,
+     "precip": 1.8,
+     "windKmh": 6,
+     "cat": "snow",
      "thunder": false
     },
     "2026-12-08": {
-     "max": -1,
+     "max": 0,
      "min": -2,
-     "precip": 0.2,
-     "windKmh": 4,
-     "cat": "cloudy",
+     "precip": 0.8,
+     "windKmh": 9,
+     "cat": "snow",
      "thunder": false
     }
    }
@@ -994,9 +994,9 @@
    "daily": {
     "2026-11-30": {
      "max": -3,
-     "min": -5,
+     "min": -4,
      "precip": 0,
-     "windKmh": 18,
+     "windKmh": 15,
      "cat": "cloudy",
      "thunder": false
     },
@@ -1010,58 +1010,58 @@
     },
     "2026-12-02": {
      "max": -3,
-     "min": -11,
+     "min": -10,
      "precip": 0,
      "windKmh": 14,
      "cat": "clear",
      "thunder": false
     },
     "2026-12-03": {
-     "max": 2,
-     "min": -7,
-     "precip": 0.2,
-     "windKmh": 3,
-     "cat": "fair",
+     "max": 0,
+     "min": -6,
+     "precip": 0.9,
+     "windKmh": 5,
+     "cat": "showers",
      "thunder": false
     },
     "2026-12-04": {
-     "max": 3,
-     "min": -5,
-     "precip": 0,
-     "windKmh": 5,
-     "cat": "fair",
-     "thunder": false
-    },
-    "2026-12-05": {
-     "max": 0,
+     "max": 1,
      "min": -5,
      "precip": 0,
      "windKmh": 3,
      "cat": "partly",
      "thunder": false
     },
-    "2026-12-06": {
+    "2026-12-05": {
      "max": -1,
-     "min": -5,
+     "min": -3,
      "precip": 0,
-     "windKmh": 5,
-     "cat": "partly",
+     "windKmh": 7,
+     "cat": "cloudy",
+     "thunder": false
+    },
+    "2026-12-06": {
+     "max": 0,
+     "min": -4,
+     "precip": 0,
+     "windKmh": 6,
+     "cat": "cloudy",
      "thunder": false
     },
     "2026-12-07": {
      "max": 0,
-     "min": -3,
-     "precip": 0,
-     "windKmh": 5,
-     "cat": "cloudy",
+     "min": -2,
+     "precip": 1.8,
+     "windKmh": 6,
+     "cat": "snow",
      "thunder": false
     },
     "2026-12-08": {
-     "max": -1,
+     "max": 0,
      "min": -2,
-     "precip": 0.2,
-     "windKmh": 4,
-     "cat": "cloudy",
+     "precip": 0.8,
+     "windKmh": 9,
+     "cat": "snow",
      "thunder": false
     }
    }
@@ -1075,9 +1075,9 @@
    "daily": {
     "2026-11-30": {
      "max": -3,
-     "min": -5,
+     "min": -4,
      "precip": 0,
-     "windKmh": 18,
+     "windKmh": 15,
      "cat": "cloudy",
      "thunder": false
     },
@@ -1091,58 +1091,58 @@
     },
     "2026-12-02": {
      "max": -3,
-     "min": -11,
+     "min": -10,
      "precip": 0,
      "windKmh": 14,
      "cat": "clear",
      "thunder": false
     },
     "2026-12-03": {
-     "max": 2,
-     "min": -7,
-     "precip": 0.2,
-     "windKmh": 3,
-     "cat": "fair",
+     "max": 0,
+     "min": -6,
+     "precip": 0.9,
+     "windKmh": 5,
+     "cat": "showers",
      "thunder": false
     },
     "2026-12-04": {
-     "max": 3,
-     "min": -5,
-     "precip": 0,
-     "windKmh": 5,
-     "cat": "fair",
-     "thunder": false
-    },
-    "2026-12-05": {
-     "max": 0,
+     "max": 1,
      "min": -5,
      "precip": 0,
      "windKmh": 3,
      "cat": "partly",
      "thunder": false
     },
-    "2026-12-06": {
+    "2026-12-05": {
      "max": -1,
-     "min": -5,
+     "min": -3,
      "precip": 0,
-     "windKmh": 5,
-     "cat": "partly",
+     "windKmh": 7,
+     "cat": "cloudy",
+     "thunder": false
+    },
+    "2026-12-06": {
+     "max": 0,
+     "min": -4,
+     "precip": 0,
+     "windKmh": 6,
+     "cat": "cloudy",
      "thunder": false
     },
     "2026-12-07": {
      "max": 0,
-     "min": -3,
-     "precip": 0,
-     "windKmh": 5,
-     "cat": "cloudy",
+     "min": -2,
+     "precip": 1.8,
+     "windKmh": 6,
+     "cat": "snow",
      "thunder": false
     },
     "2026-12-08": {
-     "max": -1,
+     "max": 0,
      "min": -2,
-     "precip": 0.2,
-     "windKmh": 4,
-     "cat": "cloudy",
+     "precip": 0.8,
+     "windKmh": 9,
+     "cat": "snow",
      "thunder": false
     }
    }
@@ -1156,9 +1156,9 @@
    "daily": {
     "2026-11-30": {
      "max": -3,
-     "min": -5,
+     "min": -4,
      "precip": 0,
-     "windKmh": 18,
+     "windKmh": 15,
      "cat": "cloudy",
      "thunder": false
     },
@@ -1172,58 +1172,58 @@
     },
     "2026-12-02": {
      "max": -3,
-     "min": -11,
+     "min": -10,
      "precip": 0,
      "windKmh": 14,
      "cat": "clear",
      "thunder": false
     },
     "2026-12-03": {
-     "max": 2,
-     "min": -7,
-     "precip": 0.2,
-     "windKmh": 3,
-     "cat": "fair",
+     "max": 0,
+     "min": -6,
+     "precip": 0.9,
+     "windKmh": 5,
+     "cat": "showers",
      "thunder": false
     },
     "2026-12-04": {
-     "max": 3,
-     "min": -5,
-     "precip": 0,
-     "windKmh": 5,
-     "cat": "fair",
-     "thunder": false
-    },
-    "2026-12-05": {
-     "max": 0,
+     "max": 1,
      "min": -5,
      "precip": 0,
      "windKmh": 3,
      "cat": "partly",
      "thunder": false
     },
-    "2026-12-06": {
+    "2026-12-05": {
      "max": -1,
-     "min": -5,
+     "min": -3,
      "precip": 0,
-     "windKmh": 5,
-     "cat": "partly",
+     "windKmh": 7,
+     "cat": "cloudy",
+     "thunder": false
+    },
+    "2026-12-06": {
+     "max": 0,
+     "min": -4,
+     "precip": 0,
+     "windKmh": 6,
+     "cat": "cloudy",
      "thunder": false
     },
     "2026-12-07": {
      "max": 0,
-     "min": -3,
-     "precip": 0,
-     "windKmh": 5,
-     "cat": "cloudy",
+     "min": -2,
+     "precip": 1.8,
+     "windKmh": 6,
+     "cat": "snow",
      "thunder": false
     },
     "2026-12-08": {
-     "max": -1,
+     "max": 0,
      "min": -2,
-     "precip": 0.2,
-     "windKmh": 4,
-     "cat": "cloudy",
+     "precip": 0.8,
+     "windKmh": 9,
+     "cat": "snow",
      "thunder": false
     }
    }
@@ -1237,9 +1237,9 @@
    "daily": {
     "2026-11-30": {
      "max": -3,
-     "min": -5,
+     "min": -4,
      "precip": 0,
-     "windKmh": 18,
+     "windKmh": 15,
      "cat": "cloudy",
      "thunder": false
     },
@@ -1253,58 +1253,58 @@
     },
     "2026-12-02": {
      "max": -3,
-     "min": -11,
+     "min": -10,
      "precip": 0,
      "windKmh": 14,
      "cat": "clear",
      "thunder": false
     },
     "2026-12-03": {
-     "max": 2,
-     "min": -7,
-     "precip": 0.2,
-     "windKmh": 3,
-     "cat": "fair",
+     "max": 0,
+     "min": -6,
+     "precip": 0.9,
+     "windKmh": 5,
+     "cat": "showers",
      "thunder": false
     },
     "2026-12-04": {
-     "max": 3,
-     "min": -5,
-     "precip": 0,
-     "windKmh": 5,
-     "cat": "fair",
-     "thunder": false
-    },
-    "2026-12-05": {
-     "max": 0,
+     "max": 1,
      "min": -5,
      "precip": 0,
      "windKmh": 3,
      "cat": "partly",
      "thunder": false
     },
-    "2026-12-06": {
+    "2026-12-05": {
      "max": -1,
-     "min": -5,
+     "min": -3,
      "precip": 0,
-     "windKmh": 5,
-     "cat": "partly",
+     "windKmh": 7,
+     "cat": "cloudy",
+     "thunder": false
+    },
+    "2026-12-06": {
+     "max": 0,
+     "min": -4,
+     "precip": 0,
+     "windKmh": 6,
+     "cat": "cloudy",
      "thunder": false
     },
     "2026-12-07": {
      "max": 0,
-     "min": -3,
-     "precip": 0,
-     "windKmh": 5,
-     "cat": "cloudy",
+     "min": -2,
+     "precip": 1.8,
+     "windKmh": 6,
+     "cat": "snow",
      "thunder": false
     },
     "2026-12-08": {
-     "max": -1,
+     "max": 0,
      "min": -2,
-     "precip": 0.2,
-     "windKmh": 4,
-     "cat": "cloudy",
+     "precip": 0.8,
+     "windKmh": 9,
+     "cat": "snow",
      "thunder": false
     }
    }
@@ -1317,16 +1317,16 @@
    },
    "daily": {
     "2026-11-30": {
-     "max": -6,
-     "min": -9,
+     "max": -7,
+     "min": -8,
      "precip": 0,
-     "windKmh": 18,
+     "windKmh": 15,
      "cat": "cloudy",
      "thunder": false
     },
     "2026-12-01": {
-     "max": -7,
-     "min": -14,
+     "max": -8,
+     "min": -13,
      "precip": 0,
      "windKmh": 15,
      "cat": "clear",
@@ -1334,58 +1334,58 @@
     },
     "2026-12-02": {
      "max": -7,
-     "min": -15,
+     "min": -14,
      "precip": 0,
      "windKmh": 14,
      "cat": "clear",
      "thunder": false
     },
     "2026-12-03": {
-     "max": -2,
-     "min": -11,
-     "precip": 0.2,
-     "windKmh": 3,
-     "cat": "fair",
+     "max": -4,
+     "min": -10,
+     "precip": 0.9,
+     "windKmh": 5,
+     "cat": "showers",
      "thunder": false
     },
     "2026-12-04": {
-     "max": -1,
-     "min": -9,
-     "precip": 0,
-     "windKmh": 5,
-     "cat": "fair",
-     "thunder": false
-    },
-    "2026-12-05": {
-     "max": -4,
+     "max": -3,
      "min": -9,
      "precip": 0,
      "windKmh": 3,
      "cat": "partly",
+     "thunder": false
+    },
+    "2026-12-05": {
+     "max": -5,
+     "min": -7,
+     "precip": 0,
+     "windKmh": 7,
+     "cat": "cloudy",
      "thunder": false
     },
     "2026-12-06": {
      "max": -4,
-     "min": -9,
+     "min": -8,
      "precip": 0,
-     "windKmh": 5,
-     "cat": "partly",
+     "windKmh": 6,
+     "cat": "cloudy",
      "thunder": false
     },
     "2026-12-07": {
      "max": -4,
-     "min": -7,
-     "precip": 0,
-     "windKmh": 5,
-     "cat": "cloudy",
+     "min": -6,
+     "precip": 1.8,
+     "windKmh": 6,
+     "cat": "snow",
      "thunder": false
     },
     "2026-12-08": {
-     "max": -5,
+     "max": -4,
      "min": -6,
-     "precip": 0.2,
-     "windKmh": 4,
-     "cat": "cloudy",
+     "precip": 0.8,
+     "windKmh": 9,
+     "cat": "snow",
      "thunder": false
     }
    }
@@ -1399,74 +1399,74 @@
    "daily": {
     "2026-11-30": {
      "max": -7,
-     "min": -9,
+     "min": -8,
      "precip": 0,
-     "windKmh": 15,
+     "windKmh": 12,
      "cat": "fog",
      "thunder": false
     },
     "2026-12-01": {
-     "max": -5,
-     "min": -14,
-     "precip": 0,
-     "windKmh": 13,
-     "cat": "clear",
-     "thunder": false
-    },
-    "2026-12-02": {
-     "max": -3,
+     "max": -6,
      "min": -14,
      "precip": 0,
      "windKmh": 12,
      "cat": "clear",
      "thunder": false
     },
+    "2026-12-02": {
+     "max": -2,
+     "min": -14,
+     "precip": 0,
+     "windKmh": 11,
+     "cat": "clear",
+     "thunder": false
+    },
     "2026-12-03": {
-     "max": 2,
-     "min": -5,
-     "precip": 0.2,
+     "max": 1,
+     "min": -4,
+     "precip": 0.8,
+     "windKmh": 6,
+     "cat": "showers",
+     "thunder": false
+    },
+    "2026-12-04": {
+     "max": 0,
+     "min": -8,
+     "precip": 0,
+     "windKmh": 5,
+     "cat": "cloudy",
+     "thunder": false
+    },
+    "2026-12-05": {
+     "max": -2,
+     "min": -7,
+     "precip": 0,
      "windKmh": 5,
      "cat": "partly",
      "thunder": false
     },
-    "2026-12-04": {
-     "max": 1,
-     "min": -7,
-     "precip": 0,
-     "windKmh": 4,
-     "cat": "fair",
-     "thunder": false
-    },
-    "2026-12-05": {
-     "max": -1,
-     "min": -9,
-     "precip": 0,
-     "windKmh": 2,
-     "cat": "cloudy",
-     "thunder": false
-    },
     "2026-12-06": {
-     "max": 1,
+     "max": 0,
      "min": -7,
-     "precip": 0,
-     "windKmh": 5,
-     "cat": "clear",
+     "precip": 0.1,
+     "windKmh": 6,
+     "cat": "partly",
      "thunder": false
     },
     "2026-12-07": {
-     "max": -1,
-     "min": -6,
-     "precip": 0,
+     "max": -2,
+     "min": -5,
+     "precip": 1.8,
      "windKmh": 5,
-     "cat": "cloudy",
+     "cat": "snow",
      "thunder": false
     },
     "2026-12-08": {
-     "max": -4,
-     "min": -6,
-     "precip": 0.1,
-     "windKmh": 4,
-     "cat": "cloudy",
+     "max": -3,
+     "min": -5,
+     "precip": 0.6,
+     "windKmh": 5,
+     "cat": "snow",
      "thunder": false
     }
    }
@@ -1479,10 +1479,10 @@
    },
    "daily": {
     "2026-11-30": {
-     "max": -5,
-     "min": -8,
+     "max": -6,
+     "min": -7,
      "precip": 0,
-     "windKmh": 19,
+     "windKmh": 15,
      "cat": "fog",
      "thunder": false
     },
@@ -1490,64 +1490,64 @@
      "max": -5,
      "min": -12,
      "precip": 0,
-     "windKmh": 16,
+     "windKmh": 15,
      "cat": "clear",
      "thunder": false
     },
     "2026-12-02": {
      "max": -2,
-     "min": -13,
+     "min": -12,
      "precip": 0,
      "windKmh": 14,
      "cat": "clear",
      "thunder": false
     },
     "2026-12-03": {
-     "max": 3,
-     "min": -6,
-     "precip": 0.3,
-     "windKmh": 5,
-     "cat": "partly",
+     "max": 2,
+     "min": -5,
+     "precip": 0.9,
+     "windKmh": 6,
+     "cat": "showers",
      "thunder": false
     },
     "2026-12-04": {
-     "max": 2,
-     "min": -6,
+     "max": 1,
+     "min": -7,
      "precip": 0,
-     "windKmh": 5,
-     "cat": "fair",
+     "windKmh": 6,
+     "cat": "cloudy",
      "thunder": false
     },
     "2026-12-05": {
      "max": -1,
-     "min": -7,
+     "min": -6,
      "precip": 0,
-     "windKmh": 3,
-     "cat": "cloudy",
+     "windKmh": 6,
+     "cat": "partly",
      "thunder": false
     },
     "2026-12-06": {
      "max": 1,
-     "min": -7,
-     "precip": 0,
-     "windKmh": 5,
-     "cat": "clear",
+     "min": -6,
+     "precip": 0.1,
+     "windKmh": 6,
+     "cat": "partly",
      "thunder": false
     },
     "2026-12-07": {
-     "max": 0,
-     "min": -6,
-     "precip": 0,
-     "windKmh": 5,
-     "cat": "cloudy",
+     "max": -1,
+     "min": -4,
+     "precip": 1.4,
+     "windKmh": 6,
+     "cat": "snow",
      "thunder": false
     },
     "2026-12-08": {
-     "max": -3,
+     "max": -2,
      "min": -5,
-     "precip": 0.1,
-     "windKmh": 4,
-     "cat": "cloudy",
+     "precip": 0.6,
+     "windKmh": 6,
+     "cat": "snow",
      "thunder": false
     }
    }
@@ -1560,18 +1560,18 @@
    },
    "daily": {
     "2026-11-30": {
-     "max": -4,
+     "max": -5,
      "min": -6,
      "precip": 0,
-     "windKmh": 15,
+     "windKmh": 12,
      "cat": "fog",
      "thunder": false
     },
     "2026-12-01": {
-     "max": -3,
+     "max": -4,
      "min": -12,
      "precip": 0,
-     "windKmh": 13,
+     "windKmh": 12,
      "cat": "clear",
      "thunder": false
     },
@@ -1579,56 +1579,56 @@
      "max": 0,
      "min": -12,
      "precip": 0,
-     "windKmh": 12,
+     "windKmh": 11,
      "cat": "clear",
      "thunder": false
     },
     "2026-12-03": {
-     "max": 4,
-     "min": -3,
-     "precip": 0.2,
+     "max": 3,
+     "min": -2,
+     "precip": 0.8,
+     "windKmh": 6,
+     "cat": "showers",
+     "thunder": false
+    },
+    "2026-12-04": {
+     "max": 2,
+     "min": -6,
+     "precip": 0,
+     "windKmh": 5,
+     "cat": "cloudy",
+     "thunder": false
+    },
+    "2026-12-05": {
+     "max": 0,
+     "min": -5,
+     "precip": 0,
      "windKmh": 5,
      "cat": "partly",
      "thunder": false
     },
-    "2026-12-04": {
-     "max": 3,
-     "min": -5,
-     "precip": 0,
-     "windKmh": 4,
-     "cat": "fair",
-     "thunder": false
-    },
-    "2026-12-05": {
-     "max": 1,
-     "min": -7,
-     "precip": 0,
-     "windKmh": 2,
-     "cat": "cloudy",
-     "thunder": false
-    },
     "2026-12-06": {
-     "max": 3,
+     "max": 2,
      "min": -5,
-     "precip": 0,
-     "windKmh": 5,
-     "cat": "clear",
+     "precip": 0.1,
+     "windKmh": 6,
+     "cat": "partly",
      "thunder": false
     },
     "2026-12-07": {
      "max": 1,
-     "min": -4,
-     "precip": 0,
+     "min": -3,
+     "precip": 1.8,
      "windKmh": 5,
-     "cat": "cloudy",
+     "cat": "snow",
      "thunder": false
     },
     "2026-12-08": {
-     "max": -2,
-     "min": -4,
-     "precip": 0.1,
-     "windKmh": 4,
-     "cat": "cloudy",
+     "max": -1,
+     "min": -3,
+     "precip": 0.6,
+     "windKmh": 5,
+     "cat": "snow",
      "thunder": false
     }
    }
@@ -1642,74 +1642,74 @@
    "daily": {
     "2026-11-30": {
      "max": -4,
-     "min": -6,
+     "min": -5,
      "precip": 0,
-     "windKmh": 19,
+     "windKmh": 15,
      "cat": "fog",
      "thunder": false
     },
     "2026-12-01": {
-     "max": -3,
+     "max": -4,
      "min": -10,
      "precip": 0,
-     "windKmh": 16,
+     "windKmh": 15,
      "cat": "clear",
      "thunder": false
     },
     "2026-12-02": {
-     "max": -1,
-     "min": -11,
+     "max": 0,
+     "min": -10,
      "precip": 0,
      "windKmh": 14,
      "cat": "clear",
      "thunder": false
     },
     "2026-12-03": {
-     "max": 4,
-     "min": -4,
-     "precip": 0.3,
-     "windKmh": 5,
-     "cat": "partly",
+     "max": 3,
+     "min": -3,
+     "precip": 0.9,
+     "windKmh": 6,
+     "cat": "showers",
      "thunder": false
     },
     "2026-12-04": {
-     "max": 3,
-     "min": -5,
-     "precip": 0,
-     "windKmh": 5,
-     "cat": "fair",
-     "thunder": false
-    },
-    "2026-12-05": {
-     "max": 1,
+     "max": 2,
      "min": -6,
      "precip": 0,
-     "windKmh": 3,
+     "windKmh": 6,
      "cat": "cloudy",
      "thunder": false
     },
-    "2026-12-06": {
-     "max": 3,
-     "min": -6,
+    "2026-12-05": {
+     "max": 0,
+     "min": -4,
      "precip": 0,
-     "windKmh": 5,
-     "cat": "clear",
+     "windKmh": 6,
+     "cat": "partly",
+     "thunder": false
+    },
+    "2026-12-06": {
+     "max": 2,
+     "min": -5,
+     "precip": 0.1,
+     "windKmh": 6,
+     "cat": "partly",
      "thunder": false
     },
     "2026-12-07": {
      "max": 1,
-     "min": -4,
-     "precip": 0,
-     "windKmh": 5,
-     "cat": "cloudy",
+     "min": -2,
+     "precip": 1.4,
+     "windKmh": 6,
+     "cat": "snow",
      "thunder": false
     },
     "2026-12-08": {
-     "max": -1,
+     "max": 0,
      "min": -3,
-     "precip": 0.1,
-     "windKmh": 4,
-     "cat": "cloudy",
+     "precip": 0.6,
+     "windKmh": 6,
+     "cat": "snow",
      "thunder": false
     }
    }
@@ -1725,15 +1725,15 @@
      "max": -5,
      "min": -7,
      "precip": 0,
-     "windKmh": 19,
+     "windKmh": 15,
      "cat": "fog",
      "thunder": false
     },
     "2026-12-01": {
      "max": -5,
-     "min": -12,
+     "min": -11,
      "precip": 0,
-     "windKmh": 16,
+     "windKmh": 15,
      "cat": "clear",
      "thunder": false
     },
@@ -1746,51 +1746,51 @@
      "thunder": false
     },
     "2026-12-03": {
-     "max": 3,
-     "min": -6,
-     "precip": 0.3,
-     "windKmh": 5,
-     "cat": "partly",
+     "max": 2,
+     "min": -5,
+     "precip": 0.9,
+     "windKmh": 6,
+     "cat": "showers",
      "thunder": false
     },
     "2026-12-04": {
-     "max": 2,
-     "min": -6,
+     "max": 1,
+     "min": -7,
      "precip": 0,
-     "windKmh": 5,
-     "cat": "fair",
+     "windKmh": 6,
+     "cat": "cloudy",
      "thunder": false
     },
     "2026-12-05": {
-     "max": 0,
-     "min": -7,
+     "max": -1,
+     "min": -6,
      "precip": 0,
-     "windKmh": 3,
-     "cat": "cloudy",
+     "windKmh": 6,
+     "cat": "partly",
      "thunder": false
     },
     "2026-12-06": {
      "max": 1,
-     "min": -7,
-     "precip": 0,
-     "windKmh": 5,
-     "cat": "clear",
+     "min": -6,
+     "precip": 0.1,
+     "windKmh": 6,
+     "cat": "partly",
      "thunder": false
     },
     "2026-12-07": {
      "max": 0,
-     "min": -5,
-     "precip": 0,
-     "windKmh": 5,
-     "cat": "cloudy",
+     "min": -3,
+     "precip": 1.4,
+     "windKmh": 6,
+     "cat": "snow",
      "thunder": false
     },
     "2026-12-08": {
-     "max": -3,
+     "max": -2,
      "min": -5,
-     "precip": 0.1,
-     "windKmh": 4,
-     "cat": "cloudy",
+     "precip": 0.6,
+     "windKmh": 6,
+     "cat": "snow",
      "thunder": false
     }
    }
@@ -1804,74 +1804,74 @@
    "daily": {
     "2026-11-30": {
      "max": -4,
-     "min": -6,
+     "min": -5,
      "precip": 0,
-     "windKmh": 19,
+     "windKmh": 15,
      "cat": "fog",
      "thunder": false
     },
     "2026-12-01": {
-     "max": -3,
+     "max": -4,
      "min": -10,
      "precip": 0,
-     "windKmh": 16,
+     "windKmh": 15,
      "cat": "clear",
      "thunder": false
     },
     "2026-12-02": {
-     "max": -1,
-     "min": -11,
+     "max": 0,
+     "min": -10,
      "precip": 0,
      "windKmh": 14,
      "cat": "clear",
      "thunder": false
     },
     "2026-12-03": {
-     "max": 4,
-     "min": -4,
-     "precip": 0.3,
-     "windKmh": 5,
-     "cat": "partly",
+     "max": 3,
+     "min": -3,
+     "precip": 0.9,
+     "windKmh": 6,
+     "cat": "showers",
      "thunder": false
     },
     "2026-12-04": {
-     "max": 3,
-     "min": -5,
-     "precip": 0,
-     "windKmh": 5,
-     "cat": "fair",
-     "thunder": false
-    },
-    "2026-12-05": {
-     "max": 1,
+     "max": 2,
      "min": -6,
      "precip": 0,
-     "windKmh": 3,
+     "windKmh": 6,
      "cat": "cloudy",
      "thunder": false
     },
-    "2026-12-06": {
-     "max": 3,
-     "min": -6,
+    "2026-12-05": {
+     "max": 0,
+     "min": -4,
      "precip": 0,
-     "windKmh": 5,
-     "cat": "clear",
+     "windKmh": 6,
+     "cat": "partly",
+     "thunder": false
+    },
+    "2026-12-06": {
+     "max": 2,
+     "min": -5,
+     "precip": 0.1,
+     "windKmh": 6,
+     "cat": "partly",
      "thunder": false
     },
     "2026-12-07": {
      "max": 1,
-     "min": -4,
-     "precip": 0,
-     "windKmh": 5,
-     "cat": "cloudy",
+     "min": -2,
+     "precip": 1.4,
+     "windKmh": 6,
+     "cat": "snow",
      "thunder": false
     },
     "2026-12-08": {
-     "max": -1,
+     "max": 0,
      "min": -3,
-     "precip": 0.1,
-     "windKmh": 4,
-     "cat": "cloudy",
+     "precip": 0.6,
+     "windKmh": 6,
+     "cat": "snow",
      "thunder": false
     }
    }
@@ -1885,74 +1885,74 @@
    "daily": {
     "2026-11-30": {
      "max": -4,
-     "min": -6,
+     "min": -5,
      "precip": 0,
-     "windKmh": 19,
+     "windKmh": 15,
      "cat": "fog",
      "thunder": false
     },
     "2026-12-01": {
-     "max": -3,
+     "max": -4,
      "min": -10,
      "precip": 0,
-     "windKmh": 16,
+     "windKmh": 15,
      "cat": "clear",
      "thunder": false
     },
     "2026-12-02": {
-     "max": -1,
-     "min": -11,
+     "max": 0,
+     "min": -10,
      "precip": 0,
      "windKmh": 14,
      "cat": "clear",
      "thunder": false
     },
     "2026-12-03": {
-     "max": 4,
-     "min": -4,
-     "precip": 0.3,
-     "windKmh": 5,
-     "cat": "partly",
+     "max": 3,
+     "min": -3,
+     "precip": 0.9,
+     "windKmh": 6,
+     "cat": "showers",
      "thunder": false
     },
     "2026-12-04": {
-     "max": 3,
-     "min": -5,
-     "precip": 0,
-     "windKmh": 5,
-     "cat": "fair",
-     "thunder": false
-    },
-    "2026-12-05": {
-     "max": 1,
+     "max": 2,
      "min": -6,
      "precip": 0,
-     "windKmh": 3,
+     "windKmh": 6,
      "cat": "cloudy",
      "thunder": false
     },
-    "2026-12-06": {
-     "max": 3,
-     "min": -6,
+    "2026-12-05": {
+     "max": 0,
+     "min": -4,
      "precip": 0,
-     "windKmh": 5,
-     "cat": "clear",
+     "windKmh": 6,
+     "cat": "partly",
+     "thunder": false
+    },
+    "2026-12-06": {
+     "max": 2,
+     "min": -5,
+     "precip": 0.1,
+     "windKmh": 6,
+     "cat": "partly",
      "thunder": false
     },
     "2026-12-07": {
      "max": 1,
-     "min": -4,
-     "precip": 0,
-     "windKmh": 5,
-     "cat": "cloudy",
+     "min": -2,
+     "precip": 1.4,
+     "windKmh": 6,
+     "cat": "snow",
      "thunder": false
     },
     "2026-12-08": {
-     "max": -1,
+     "max": 0,
      "min": -3,
-     "precip": 0.1,
-     "windKmh": 4,
-     "cat": "cloudy",
+     "precip": 0.6,
+     "windKmh": 6,
+     "cat": "snow",
      "thunder": false
     }
    }
@@ -1965,10 +1965,10 @@
    },
    "daily": {
     "2026-11-30": {
-     "max": -2,
-     "min": -5,
+     "max": -3,
+     "min": -4,
      "precip": 0,
-     "windKmh": 19,
+     "windKmh": 15,
      "cat": "fog",
      "thunder": false
     },
@@ -1976,64 +1976,64 @@
      "max": -2,
      "min": -9,
      "precip": 0,
-     "windKmh": 16,
+     "windKmh": 15,
      "cat": "clear",
      "thunder": false
     },
     "2026-12-02": {
      "max": 1,
-     "min": -10,
+     "min": -9,
      "precip": 0,
      "windKmh": 14,
      "cat": "clear",
      "thunder": false
     },
     "2026-12-03": {
-     "max": 6,
-     "min": -3,
-     "precip": 0.3,
-     "windKmh": 5,
-     "cat": "partly",
+     "max": 5,
+     "min": -2,
+     "precip": 0.9,
+     "windKmh": 6,
+     "cat": "showers",
      "thunder": false
     },
     "2026-12-04": {
-     "max": 5,
-     "min": -3,
+     "max": 4,
+     "min": -4,
      "precip": 0,
-     "windKmh": 5,
-     "cat": "fair",
+     "windKmh": 6,
+     "cat": "cloudy",
      "thunder": false
     },
     "2026-12-05": {
      "max": 2,
-     "min": -4,
+     "min": -3,
      "precip": 0,
-     "windKmh": 3,
-     "cat": "cloudy",
+     "windKmh": 6,
+     "cat": "partly",
      "thunder": false
     },
     "2026-12-06": {
      "max": 4,
-     "min": -4,
-     "precip": 0,
-     "windKmh": 5,
-     "cat": "clear",
+     "min": -3,
+     "precip": 0.1,
+     "windKmh": 6,
+     "cat": "partly",
      "thunder": false
     },
     "2026-12-07": {
-     "max": 3,
-     "min": -3,
-     "precip": 0,
-     "windKmh": 5,
-     "cat": "cloudy",
+     "max": 2,
+     "min": -1,
+     "precip": 1.4,
+     "windKmh": 6,
+     "cat": "snow",
      "thunder": false
     },
     "2026-12-08": {
-     "max": 0,
+     "max": 1,
      "min": -2,
-     "precip": 0.1,
-     "windKmh": 4,
-     "cat": "cloudy",
+     "precip": 0.6,
+     "windKmh": 6,
+     "cat": "snow",
      "thunder": false
     }
    }
@@ -2046,15 +2046,15 @@
    },
    "daily": {
     "2026-11-30": {
-     "max": -1,
-     "min": -4,
+     "max": -2,
+     "min": -3,
      "precip": 0,
-     "windKmh": 23,
+     "windKmh": 21,
      "cat": "cloudy",
      "thunder": false
     },
     "2026-12-01": {
-     "max": -2,
+     "max": -3,
      "min": -8,
      "precip": 0,
      "windKmh": 19,
@@ -2070,51 +2070,51 @@
      "thunder": false
     },
     "2026-12-03": {
-     "max": 3,
-     "min": -6,
-     "precip": 0.2,
-     "windKmh": 4,
-     "cat": "fair",
+     "max": 1,
+     "min": -5,
+     "precip": 1,
+     "windKmh": 7,
+     "cat": "showers",
      "thunder": false
     },
     "2026-12-04": {
-     "max": 4,
-     "min": -3,
+     "max": 2,
+     "min": -5,
      "precip": 0,
-     "windKmh": 9,
-     "cat": "fair",
+     "windKmh": 3,
+     "cat": "partly",
      "thunder": false
     },
     "2026-12-05": {
-     "max": 2,
+     "max": 0,
      "min": -2,
      "precip": 0,
-     "windKmh": 5,
+     "windKmh": 8,
      "cat": "cloudy",
      "thunder": false
     },
     "2026-12-06": {
-     "max": 0,
-     "min": -4,
+     "max": 1,
+     "min": -3,
      "precip": 0,
-     "windKmh": 6,
-     "cat": "partly",
+     "windKmh": 8,
+     "cat": "cloudy",
      "thunder": false
     },
     "2026-12-07": {
      "max": 1,
-     "min": -2,
-     "precip": 0,
+     "min": -1,
+     "precip": 1.5,
      "windKmh": 6,
-     "cat": "partly",
+     "cat": "snow",
      "thunder": false
     },
     "2026-12-08": {
      "max": 1,
      "min": -1,
-     "precip": 0.2,
-     "windKmh": 5,
-     "cat": "cloudy",
+     "precip": 0.9,
+     "windKmh": 10,
+     "cat": "snow",
      "thunder": false
     }
    }
@@ -2127,15 +2127,15 @@
    },
    "daily": {
     "2026-11-30": {
-     "max": -1,
-     "min": -4,
+     "max": -2,
+     "min": -3,
      "precip": 0,
-     "windKmh": 23,
+     "windKmh": 21,
      "cat": "cloudy",
      "thunder": false
     },
     "2026-12-01": {
-     "max": -2,
+     "max": -3,
      "min": -8,
      "precip": 0,
      "windKmh": 19,
@@ -2151,51 +2151,51 @@
      "thunder": false
     },
     "2026-12-03": {
-     "max": 3,
-     "min": -6,
-     "precip": 0.2,
-     "windKmh": 4,
-     "cat": "fair",
+     "max": 1,
+     "min": -5,
+     "precip": 1,
+     "windKmh": 7,
+     "cat": "showers",
      "thunder": false
     },
     "2026-12-04": {
-     "max": 4,
-     "min": -3,
+     "max": 2,
+     "min": -5,
      "precip": 0,
-     "windKmh": 9,
-     "cat": "fair",
+     "windKmh": 3,
+     "cat": "partly",
      "thunder": false
     },
     "2026-12-05": {
-     "max": 2,
+     "max": 0,
      "min": -2,
      "precip": 0,
-     "windKmh": 5,
+     "windKmh": 8,
      "cat": "cloudy",
      "thunder": false
     },
     "2026-12-06": {
-     "max": 0,
-     "min": -4,
+     "max": 1,
+     "min": -3,
      "precip": 0,
-     "windKmh": 6,
-     "cat": "partly",
+     "windKmh": 8,
+     "cat": "cloudy",
      "thunder": false
     },
     "2026-12-07": {
      "max": 1,
-     "min": -2,
-     "precip": 0,
+     "min": -1,
+     "precip": 1.5,
      "windKmh": 6,
-     "cat": "partly",
+     "cat": "snow",
      "thunder": false
     },
     "2026-12-08": {
      "max": 1,
      "min": -1,
-     "precip": 0.2,
-     "windKmh": 5,
-     "cat": "cloudy",
+     "precip": 0.9,
+     "windKmh": 10,
+     "cat": "snow",
      "thunder": false
     }
    }
@@ -2209,9 +2209,9 @@
    "daily": {
     "2026-11-30": {
      "max": -2,
-     "min": -5,
+     "min": -4,
      "precip": 0,
-     "windKmh": 28,
+     "windKmh": 26,
      "cat": "cloudy",
      "thunder": false
     },
@@ -2232,51 +2232,51 @@
      "thunder": false
     },
     "2026-12-03": {
-     "max": 1,
-     "min": -7,
-     "precip": 0.2,
-     "windKmh": 6,
-     "cat": "clear",
+     "max": 0,
+     "min": -6,
+     "precip": 1.1,
+     "windKmh": 10,
+     "cat": "showers",
      "thunder": false
     },
     "2026-12-04": {
      "max": 2,
-     "min": -2,
+     "min": -4,
      "precip": 0,
-     "windKmh": 13,
+     "windKmh": 7,
      "cat": "cloudy",
      "thunder": false
     },
     "2026-12-05": {
-     "max": 0,
+     "max": -1,
      "min": -2,
-     "precip": 0,
-     "windKmh": 6,
-     "cat": "cloudy",
-     "thunder": false
-    },
-    "2026-12-06": {
-     "max": -3,
-     "min": -5,
      "precip": 0,
      "windKmh": 9,
      "cat": "cloudy",
      "thunder": false
     },
+    "2026-12-06": {
+     "max": -2,
+     "min": -4,
+     "precip": 0,
+     "windKmh": 10,
+     "cat": "cloudy",
+     "thunder": false
+    },
     "2026-12-07": {
      "max": 0,
-     "min": -3,
-     "precip": 0,
+     "min": -2,
+     "precip": 0.9,
      "windKmh": 8,
-     "cat": "cloudy",
+     "cat": "snow",
      "thunder": false
     },
     "2026-12-08": {
      "max": 0,
      "min": -2,
-     "precip": 0.1,
-     "windKmh": 4,
-     "cat": "cloudy",
+     "precip": 1,
+     "windKmh": 10,
+     "cat": "snow",
      "thunder": false
     }
    }
@@ -2289,43 +2289,43 @@
    },
    "daily": {
     "2026-11-30": {
-     "max": 0,
-     "min": -4,
+     "max": -1,
+     "min": -2,
      "precip": 0,
-     "windKmh": 17,
+     "windKmh": 13,
      "cat": "cloudy",
      "thunder": false
     },
     "2026-12-01": {
-     "max": -1,
+     "max": -2,
      "min": -7,
      "precip": 0,
-     "windKmh": 13,
+     "windKmh": 14,
      "cat": "clear",
      "thunder": false
     },
     "2026-12-02": {
      "max": -2,
-     "min": -9,
+     "min": -8,
      "precip": 0,
      "windKmh": 8,
      "cat": "clear",
      "thunder": false
     },
     "2026-12-03": {
-     "max": 0,
-     "min": -7,
-     "precip": 0,
+     "max": -1,
+     "min": -6,
+     "precip": 1.2,
      "windKmh": 3,
-     "cat": "clear",
+     "cat": "showers",
      "thunder": false
     },
     "2026-12-04": {
-     "max": 3,
+     "max": 0,
      "min": -2,
      "precip": 0,
-     "windKmh": 7,
-     "cat": "partly",
+     "windKmh": 4,
+     "cat": "cloudy",
      "thunder": false
     },
     "2026-12-05": {
@@ -2337,27 +2337,27 @@
      "thunder": false
     },
     "2026-12-06": {
-     "max": -1,
-     "min": -3,
+     "max": 1,
+     "min": -2,
      "precip": 0,
-     "windKmh": 7,
+     "windKmh": 9,
      "cat": "cloudy",
      "thunder": false
     },
     "2026-12-07": {
-     "max": 0,
-     "min": -2,
-     "precip": 0,
+     "max": 1,
+     "min": -1,
+     "precip": 1.6,
      "windKmh": 5,
-     "cat": "cloudy",
+     "cat": "snow",
      "thunder": false
     },
     "2026-12-08": {
-     "max": 0,
-     "min": -2,
-     "precip": 0.1,
-     "windKmh": 3,
-     "cat": "cloudy",
+     "max": 1,
+     "min": 0,
+     "precip": 0.6,
+     "windKmh": 14,
+     "cat": "snow",
      "thunder": false
     }
    }
@@ -2373,7 +2373,7 @@
      "max": -2,
      "min": -4,
      "precip": 0,
-     "windKmh": 18,
+     "windKmh": 15,
      "cat": "cloudy",
      "thunder": false
     },
@@ -2394,51 +2394,51 @@
      "thunder": false
     },
     "2026-12-03": {
-     "max": 3,
-     "min": -6,
-     "precip": 0.2,
-     "windKmh": 3,
-     "cat": "fair",
+     "max": 1,
+     "min": -5,
+     "precip": 0.9,
+     "windKmh": 5,
+     "cat": "showers",
      "thunder": false
     },
     "2026-12-04": {
-     "max": 4,
-     "min": -4,
-     "precip": 0,
-     "windKmh": 5,
-     "cat": "fair",
-     "thunder": false
-    },
-    "2026-12-05": {
-     "max": 1,
+     "max": 2,
      "min": -4,
      "precip": 0,
      "windKmh": 3,
      "cat": "partly",
      "thunder": false
     },
-    "2026-12-06": {
+    "2026-12-05": {
      "max": 0,
-     "min": -5,
+     "min": -3,
      "precip": 0,
-     "windKmh": 5,
-     "cat": "partly",
+     "windKmh": 7,
+     "cat": "cloudy",
+     "thunder": false
+    },
+    "2026-12-06": {
+     "max": 1,
+     "min": -3,
+     "precip": 0,
+     "windKmh": 6,
+     "cat": "cloudy",
      "thunder": false
     },
     "2026-12-07": {
      "max": 1,
-     "min": -3,
-     "precip": 0,
-     "windKmh": 5,
-     "cat": "cloudy",
+     "min": -2,
+     "precip": 1.8,
+     "windKmh": 6,
+     "cat": "snow",
      "thunder": false
     },
     "2026-12-08": {
-     "max": 0,
-     "min": -2,
-     "precip": 0.2,
-     "windKmh": 4,
-     "cat": "cloudy",
+     "max": 1,
+     "min": -1,
+     "precip": 0.8,
+     "windKmh": 9,
+     "cat": "snow",
      "thunder": false
     }
    }
@@ -2451,18 +2451,18 @@
    },
    "daily": {
     "2026-11-30": {
-     "max": -6,
-     "min": -9,
+     "max": -7,
+     "min": -8,
      "precip": 0,
-     "windKmh": 13,
+     "windKmh": 11,
      "cat": "cloudy",
      "thunder": false
     },
     "2026-12-01": {
-     "max": -7,
+     "max": -8,
      "min": -13,
      "precip": 0,
-     "windKmh": 11,
+     "windKmh": 12,
      "cat": "clear",
      "thunder": false
     },
@@ -2475,51 +2475,51 @@
      "thunder": false
     },
     "2026-12-03": {
-     "max": -2,
-     "min": -10,
-     "precip": 0.1,
-     "windKmh": 2,
-     "cat": "partly",
+     "max": -3,
+     "min": -9,
+     "precip": 0.8,
+     "windKmh": 5,
+     "cat": "showers",
      "thunder": false
     },
     "2026-12-04": {
-     "max": -1,
-     "min": -9,
-     "precip": 0,
-     "windKmh": 2,
-     "cat": "fair",
-     "thunder": false
-    },
-    "2026-12-05": {
-     "max": -4,
+     "max": -3,
      "min": -9,
      "precip": 0,
      "windKmh": 3,
      "cat": "partly",
      "thunder": false
     },
-    "2026-12-06": {
-     "max": -4,
-     "min": -9,
-     "precip": 0,
-     "windKmh": 5,
-     "cat": "partly",
-     "thunder": false
-    },
-    "2026-12-07": {
-     "max": -4,
+    "2026-12-05": {
+     "max": -5,
      "min": -7,
      "precip": 0,
      "windKmh": 5,
      "cat": "cloudy",
      "thunder": false
     },
-    "2026-12-08": {
-     "max": -5,
-     "min": -6,
-     "precip": 0.1,
-     "windKmh": 4,
+    "2026-12-06": {
+     "max": -4,
+     "min": -8,
+     "precip": 0,
+     "windKmh": 7,
      "cat": "cloudy",
+     "thunder": false
+    },
+    "2026-12-07": {
+     "max": -4,
+     "min": -6,
+     "precip": 2,
+     "windKmh": 6,
+     "cat": "snow",
+     "thunder": false
+    },
+    "2026-12-08": {
+     "max": -4,
+     "min": -5,
+     "precip": 0.7,
+     "windKmh": 6,
+     "cat": "snow",
      "thunder": false
     }
    }
@@ -2533,9 +2533,9 @@
    "daily": {
     "2026-11-30": {
      "max": -8,
-     "min": -10,
+     "min": -9,
      "precip": 0,
-     "windKmh": 15,
+     "windKmh": 12,
      "cat": "fog",
      "thunder": false
     },
@@ -2543,64 +2543,64 @@
      "max": -7,
      "min": -15,
      "precip": 0,
-     "windKmh": 13,
-     "cat": "clear",
-     "thunder": false
-    },
-    "2026-12-02": {
-     "max": -4,
-     "min": -16,
-     "precip": 0,
      "windKmh": 12,
      "cat": "clear",
      "thunder": false
     },
+    "2026-12-02": {
+     "max": -3,
+     "min": -15,
+     "precip": 0,
+     "windKmh": 11,
+     "cat": "clear",
+     "thunder": false
+    },
     "2026-12-03": {
-     "max": 1,
-     "min": -6,
-     "precip": 0.2,
+     "max": 0,
+     "min": -5,
+     "precip": 0.8,
+     "windKmh": 6,
+     "cat": "showers",
+     "thunder": false
+    },
+    "2026-12-04": {
+     "max": -1,
+     "min": -9,
+     "precip": 0,
+     "windKmh": 5,
+     "cat": "cloudy",
+     "thunder": false
+    },
+    "2026-12-05": {
+     "max": -3,
+     "min": -8,
+     "precip": 0,
      "windKmh": 5,
      "cat": "partly",
      "thunder": false
     },
-    "2026-12-04": {
-     "max": 0,
-     "min": -8,
-     "precip": 0,
-     "windKmh": 4,
-     "cat": "fair",
-     "thunder": false
-    },
-    "2026-12-05": {
-     "max": -2,
-     "min": -10,
-     "precip": 0,
-     "windKmh": 2,
-     "cat": "cloudy",
-     "thunder": false
-    },
     "2026-12-06": {
-     "max": 0,
+     "max": -1,
      "min": -8,
-     "precip": 0,
-     "windKmh": 5,
-     "cat": "clear",
+     "precip": 0.1,
+     "windKmh": 6,
+     "cat": "partly",
      "thunder": false
     },
     "2026-12-07": {
-     "max": -2,
-     "min": -7,
-     "precip": 0,
+     "max": -3,
+     "min": -6,
+     "precip": 1.8,
      "windKmh": 5,
-     "cat": "cloudy",
+     "cat": "snow",
      "thunder": false
     },
     "2026-12-08": {
-     "max": -5,
-     "min": -7,
-     "precip": 0.1,
-     "windKmh": 4,
-     "cat": "cloudy",
+     "max": -4,
+     "min": -6,
+     "precip": 0.6,
+     "windKmh": 5,
+     "cat": "snow",
      "thunder": false
     }
    }
@@ -2614,9 +2614,9 @@
    "daily": {
     "2026-11-30": {
      "max": -8,
-     "min": -10,
+     "min": -9,
      "precip": 0,
-     "windKmh": 15,
+     "windKmh": 12,
      "cat": "fog",
      "thunder": false
     },
@@ -2624,64 +2624,64 @@
      "max": -7,
      "min": -15,
      "precip": 0,
-     "windKmh": 13,
+     "windKmh": 12,
      "cat": "clear",
      "thunder": false
     },
     "2026-12-02": {
      "max": -4,
-     "min": -16,
+     "min": -15,
      "precip": 0,
-     "windKmh": 12,
+     "windKmh": 11,
      "cat": "clear",
      "thunder": false
     },
     "2026-12-03": {
-     "max": 1,
-     "min": -7,
-     "precip": 0.2,
+     "max": 0,
+     "min": -5,
+     "precip": 0.8,
+     "windKmh": 6,
+     "cat": "showers",
+     "thunder": false
+    },
+    "2026-12-04": {
+     "max": -1,
+     "min": -9,
+     "precip": 0,
+     "windKmh": 5,
+     "cat": "cloudy",
+     "thunder": false
+    },
+    "2026-12-05": {
+     "max": -4,
+     "min": -8,
+     "precip": 0,
      "windKmh": 5,
      "cat": "partly",
      "thunder": false
     },
-    "2026-12-04": {
-     "max": 0,
-     "min": -8,
-     "precip": 0,
-     "windKmh": 4,
-     "cat": "fair",
-     "thunder": false
-    },
-    "2026-12-05": {
-     "max": -2,
-     "min": -10,
-     "precip": 0,
-     "windKmh": 2,
-     "cat": "cloudy",
-     "thunder": false
-    },
     "2026-12-06": {
-     "max": 0,
-     "min": -9,
-     "precip": 0,
-     "windKmh": 5,
-     "cat": "clear",
+     "max": -1,
+     "min": -8,
+     "precip": 0.1,
+     "windKmh": 6,
+     "cat": "partly",
      "thunder": false
     },
     "2026-12-07": {
-     "max": -2,
-     "min": -7,
-     "precip": 0,
+     "max": -3,
+     "min": -6,
+     "precip": 1.8,
      "windKmh": 5,
-     "cat": "cloudy",
+     "cat": "snow",
      "thunder": false
     },
     "2026-12-08": {
-     "max": -5,
-     "min": -7,
-     "precip": 0.1,
-     "windKmh": 4,
-     "cat": "cloudy",
+     "max": -4,
+     "min": -6,
+     "precip": 0.6,
+     "windKmh": 5,
+     "cat": "snow",
      "thunder": false
     }
    }
@@ -2697,15 +2697,15 @@
      "max": -6,
      "min": -8,
      "precip": 0,
-     "windKmh": 19,
+     "windKmh": 15,
      "cat": "fog",
      "thunder": false
     },
     "2026-12-01": {
      "max": -6,
-     "min": -13,
+     "min": -12,
      "precip": 0,
-     "windKmh": 16,
+     "windKmh": 15,
      "cat": "clear",
      "thunder": false
     },
@@ -2718,51 +2718,51 @@
      "thunder": false
     },
     "2026-12-03": {
-     "max": 2,
-     "min": -7,
-     "precip": 0.3,
-     "windKmh": 5,
-     "cat": "partly",
+     "max": 1,
+     "min": -6,
+     "precip": 0.9,
+     "windKmh": 6,
+     "cat": "showers",
      "thunder": false
     },
     "2026-12-04": {
-     "max": 1,
-     "min": -7,
+     "max": 0,
+     "min": -8,
      "precip": 0,
-     "windKmh": 5,
-     "cat": "fair",
+     "windKmh": 6,
+     "cat": "cloudy",
      "thunder": false
     },
     "2026-12-05": {
-     "max": -1,
-     "min": -8,
+     "max": -2,
+     "min": -7,
      "precip": 0,
-     "windKmh": 3,
-     "cat": "cloudy",
+     "windKmh": 6,
+     "cat": "partly",
      "thunder": false
     },
     "2026-12-06": {
      "max": 0,
-     "min": -8,
-     "precip": 0,
-     "windKmh": 5,
-     "cat": "clear",
+     "min": -7,
+     "precip": 0.1,
+     "windKmh": 6,
+     "cat": "partly",
      "thunder": false
     },
     "2026-12-07": {
      "max": -1,
-     "min": -6,
-     "precip": 0,
-     "windKmh": 5,
-     "cat": "cloudy",
+     "min": -4,
+     "precip": 1.4,
+     "windKmh": 6,
+     "cat": "snow",
      "thunder": false
     },
     "2026-12-08": {
-     "max": -4,
+     "max": -3,
      "min": -6,
-     "precip": 0.1,
-     "windKmh": 4,
-     "cat": "cloudy",
+     "precip": 0.6,
+     "windKmh": 6,
+     "cat": "snow",
      "thunder": false
     }
    }
@@ -2775,15 +2775,15 @@
    },
    "daily": {
     "2026-11-30": {
-     "max": -3,
-     "min": -6,
+     "max": -4,
+     "min": -5,
      "precip": 0,
-     "windKmh": 18,
+     "windKmh": 15,
      "cat": "cloudy",
      "thunder": false
     },
     "2026-12-01": {
-     "max": -4,
+     "max": -5,
      "min": -10,
      "precip": 0,
      "windKmh": 15,
@@ -2799,51 +2799,51 @@
      "thunder": false
     },
     "2026-12-03": {
-     "max": 1,
-     "min": -8,
-     "precip": 0.2,
-     "windKmh": 3,
-     "cat": "fair",
+     "max": 0,
+     "min": -7,
+     "precip": 0.9,
+     "windKmh": 5,
+     "cat": "showers",
      "thunder": false
     },
     "2026-12-04": {
-     "max": 2,
-     "min": -6,
-     "precip": 0,
-     "windKmh": 5,
-     "cat": "fair",
-     "thunder": false
-    },
-    "2026-12-05": {
-     "max": 0,
+     "max": 1,
      "min": -6,
      "precip": 0,
      "windKmh": 3,
      "cat": "partly",
+     "thunder": false
+    },
+    "2026-12-05": {
+     "max": -2,
+     "min": -4,
+     "precip": 0,
+     "windKmh": 7,
+     "cat": "cloudy",
      "thunder": false
     },
     "2026-12-06": {
      "max": -1,
-     "min": -6,
+     "min": -5,
      "precip": 0,
-     "windKmh": 5,
-     "cat": "partly",
+     "windKmh": 6,
+     "cat": "cloudy",
      "thunder": false
     },
     "2026-12-07": {
      "max": -1,
-     "min": -4,
-     "precip": 0,
-     "windKmh": 5,
-     "cat": "cloudy",
+     "min": -3,
+     "precip": 1.8,
+     "windKmh": 6,
+     "cat": "snow",
      "thunder": false
     },
     "2026-12-08": {
      "max": -1,
      "min": -3,
-     "precip": 0.2,
-     "windKmh": 4,
-     "cat": "cloudy",
+     "precip": 0.8,
+     "windKmh": 9,
+     "cat": "snow",
      "thunder": false
     }
    }
@@ -2857,9 +2857,9 @@
    "daily": {
     "2026-11-30": {
      "max": -3,
-     "min": -5,
+     "min": -4,
      "precip": 0,
-     "windKmh": 18,
+     "windKmh": 15,
      "cat": "cloudy",
      "thunder": false
     },
@@ -2873,58 +2873,58 @@
     },
     "2026-12-02": {
      "max": -3,
-     "min": -11,
+     "min": -10,
      "precip": 0,
      "windKmh": 14,
      "cat": "clear",
      "thunder": false
     },
     "2026-12-03": {
-     "max": 2,
-     "min": -7,
-     "precip": 0.2,
-     "windKmh": 3,
-     "cat": "fair",
+     "max": 0,
+     "min": -6,
+     "precip": 0.9,
+     "windKmh": 5,
+     "cat": "showers",
      "thunder": false
     },
     "2026-12-04": {
-     "max": 3,
-     "min": -5,
-     "precip": 0,
-     "windKmh": 5,
-     "cat": "fair",
-     "thunder": false
-    },
-    "2026-12-05": {
-     "max": 0,
+     "max": 1,
      "min": -5,
      "precip": 0,
      "windKmh": 3,
      "cat": "partly",
      "thunder": false
     },
-    "2026-12-06": {
+    "2026-12-05": {
      "max": -1,
-     "min": -5,
+     "min": -3,
      "precip": 0,
-     "windKmh": 5,
-     "cat": "partly",
+     "windKmh": 7,
+     "cat": "cloudy",
+     "thunder": false
+    },
+    "2026-12-06": {
+     "max": 0,
+     "min": -4,
+     "precip": 0,
+     "windKmh": 6,
+     "cat": "cloudy",
      "thunder": false
     },
     "2026-12-07": {
      "max": 0,
-     "min": -3,
-     "precip": 0,
-     "windKmh": 5,
-     "cat": "cloudy",
+     "min": -2,
+     "precip": 1.8,
+     "windKmh": 6,
+     "cat": "snow",
      "thunder": false
     },
     "2026-12-08": {
-     "max": -1,
+     "max": 0,
      "min": -2,
-     "precip": 0.2,
-     "windKmh": 4,
-     "cat": "cloudy",
+     "precip": 0.8,
+     "windKmh": 9,
+     "cat": "snow",
      "thunder": false
     }
    }
@@ -2937,15 +2937,15 @@
    },
    "daily": {
     "2026-11-30": {
-     "max": -1,
-     "min": -4,
+     "max": -2,
+     "min": -3,
      "precip": 0,
-     "windKmh": 23,
+     "windKmh": 21,
      "cat": "cloudy",
      "thunder": false
     },
     "2026-12-01": {
-     "max": -2,
+     "max": -3,
      "min": -8,
      "precip": 0,
      "windKmh": 19,
@@ -2961,51 +2961,51 @@
      "thunder": false
     },
     "2026-12-03": {
-     "max": 3,
-     "min": -6,
-     "precip": 0.2,
-     "windKmh": 4,
-     "cat": "fair",
+     "max": 1,
+     "min": -5,
+     "precip": 1,
+     "windKmh": 7,
+     "cat": "showers",
      "thunder": false
     },
     "2026-12-04": {
-     "max": 4,
-     "min": -3,
+     "max": 2,
+     "min": -5,
      "precip": 0,
-     "windKmh": 9,
-     "cat": "fair",
+     "windKmh": 3,
+     "cat": "partly",
      "thunder": false
     },
     "2026-12-05": {
-     "max": 2,
+     "max": 0,
      "min": -2,
      "precip": 0,
-     "windKmh": 5,
+     "windKmh": 8,
      "cat": "cloudy",
      "thunder": false
     },
     "2026-12-06": {
-     "max": 0,
-     "min": -4,
+     "max": 1,
+     "min": -3,
      "precip": 0,
-     "windKmh": 6,
-     "cat": "partly",
+     "windKmh": 8,
+     "cat": "cloudy",
      "thunder": false
     },
     "2026-12-07": {
      "max": 1,
-     "min": -2,
-     "precip": 0,
+     "min": -1,
+     "precip": 1.5,
      "windKmh": 6,
-     "cat": "partly",
+     "cat": "snow",
      "thunder": false
     },
     "2026-12-08": {
      "max": 1,
      "min": -1,
-     "precip": 0.2,
-     "windKmh": 5,
-     "cat": "cloudy",
+     "precip": 0.9,
+     "windKmh": 10,
+     "cat": "snow",
      "thunder": false
     }
    }
@@ -3019,9 +3019,9 @@
    "daily": {
     "2026-11-30": {
      "max": -6,
-     "min": -8,
+     "min": -7,
      "precip": 0,
-     "windKmh": 15,
+     "windKmh": 12,
      "cat": "fog",
      "thunder": false
     },
@@ -3029,64 +3029,64 @@
      "max": -5,
      "min": -13,
      "precip": 0,
-     "windKmh": 13,
+     "windKmh": 12,
      "cat": "clear",
      "thunder": false
     },
     "2026-12-02": {
      "max": -2,
-     "min": -14,
+     "min": -13,
      "precip": 0,
-     "windKmh": 12,
+     "windKmh": 11,
      "cat": "clear",
      "thunder": false
     },
     "2026-12-03": {
-     "max": 3,
-     "min": -5,
-     "precip": 0.2,
+     "max": 2,
+     "min": -3,
+     "precip": 0.8,
+     "windKmh": 6,
+     "cat": "showers",
+     "thunder": false
+    },
+    "2026-12-04": {
+     "max": 1,
+     "min": -7,
+     "precip": 0,
+     "windKmh": 5,
+     "cat": "cloudy",
+     "thunder": false
+    },
+    "2026-12-05": {
+     "max": -2,
+     "min": -6,
+     "precip": 0,
      "windKmh": 5,
      "cat": "partly",
      "thunder": false
     },
-    "2026-12-04": {
-     "max": 2,
-     "min": -6,
-     "precip": 0,
-     "windKmh": 4,
-     "cat": "fair",
-     "thunder": false
-    },
-    "2026-12-05": {
-     "max": -1,
-     "min": -8,
-     "precip": 0,
-     "windKmh": 2,
-     "cat": "cloudy",
-     "thunder": false
-    },
     "2026-12-06": {
-     "max": 2,
-     "min": -7,
-     "precip": 0,
-     "windKmh": 5,
-     "cat": "clear",
+     "max": 0,
+     "min": -6,
+     "precip": 0.1,
+     "windKmh": 6,
+     "cat": "partly",
      "thunder": false
     },
     "2026-12-07": {
      "max": -1,
-     "min": -6,
-     "precip": 0,
+     "min": -4,
+     "precip": 1.8,
      "windKmh": 5,
-     "cat": "cloudy",
+     "cat": "snow",
      "thunder": false
     },
     "2026-12-08": {
-     "max": -3,
-     "min": -5,
-     "precip": 0.1,
-     "windKmh": 4,
-     "cat": "cloudy",
+     "max": -2,
+     "min": -4,
+     "precip": 0.6,
+     "windKmh": 5,
+     "cat": "snow",
      "thunder": false
     }
    }
@@ -3099,18 +3099,18 @@
    },
    "daily": {
     "2026-11-30": {
-     "max": -4,
+     "max": -5,
      "min": -6,
      "precip": 0,
-     "windKmh": 15,
+     "windKmh": 12,
      "cat": "fog",
      "thunder": false
     },
     "2026-12-01": {
-     "max": -3,
+     "max": -4,
      "min": -12,
      "precip": 0,
-     "windKmh": 13,
+     "windKmh": 12,
      "cat": "clear",
      "thunder": false
     },
@@ -3118,56 +3118,56 @@
      "max": 0,
      "min": -12,
      "precip": 0,
-     "windKmh": 12,
+     "windKmh": 11,
      "cat": "clear",
      "thunder": false
     },
     "2026-12-03": {
-     "max": 4,
-     "min": -3,
-     "precip": 0.2,
+     "max": 3,
+     "min": -2,
+     "precip": 0.8,
+     "windKmh": 6,
+     "cat": "showers",
+     "thunder": false
+    },
+    "2026-12-04": {
+     "max": 2,
+     "min": -6,
+     "precip": 0,
+     "windKmh": 5,
+     "cat": "cloudy",
+     "thunder": false
+    },
+    "2026-12-05": {
+     "max": 0,
+     "min": -5,
+     "precip": 0,
      "windKmh": 5,
      "cat": "partly",
      "thunder": false
     },
-    "2026-12-04": {
-     "max": 3,
-     "min": -5,
-     "precip": 0,
-     "windKmh": 4,
-     "cat": "fair",
-     "thunder": false
-    },
-    "2026-12-05": {
-     "max": 1,
-     "min": -7,
-     "precip": 0,
-     "windKmh": 2,
-     "cat": "cloudy",
-     "thunder": false
-    },
     "2026-12-06": {
-     "max": 3,
+     "max": 2,
      "min": -5,
-     "precip": 0,
-     "windKmh": 5,
-     "cat": "clear",
+     "precip": 0.1,
+     "windKmh": 6,
+     "cat": "partly",
      "thunder": false
     },
     "2026-12-07": {
      "max": 1,
-     "min": -4,
-     "precip": 0,
+     "min": -3,
+     "precip": 1.8,
      "windKmh": 5,
-     "cat": "cloudy",
+     "cat": "snow",
      "thunder": false
     },
     "2026-12-08": {
-     "max": -2,
-     "min": -4,
-     "precip": 0.1,
-     "windKmh": 4,
-     "cat": "cloudy",
+     "max": -1,
+     "min": -3,
+     "precip": 0.6,
+     "windKmh": 5,
+     "cat": "snow",
      "thunder": false
     }
    }
@@ -3181,9 +3181,9 @@
    "daily": {
     "2026-11-30": {
      "max": -3,
-     "min": -5,
+     "min": -4,
      "precip": 0,
-     "windKmh": 18,
+     "windKmh": 15,
      "cat": "cloudy",
      "thunder": false
     },
@@ -3197,58 +3197,58 @@
     },
     "2026-12-02": {
      "max": -3,
-     "min": -11,
+     "min": -10,
      "precip": 0,
      "windKmh": 14,
      "cat": "clear",
      "thunder": false
     },
     "2026-12-03": {
-     "max": 2,
-     "min": -7,
-     "precip": 0.2,
-     "windKmh": 3,
-     "cat": "fair",
+     "max": 0,
+     "min": -6,
+     "precip": 0.9,
+     "windKmh": 5,
+     "cat": "showers",
      "thunder": false
     },
     "2026-12-04": {
-     "max": 3,
-     "min": -5,
-     "precip": 0,
-     "windKmh": 5,
-     "cat": "fair",
-     "thunder": false
-    },
-    "2026-12-05": {
-     "max": 0,
+     "max": 1,
      "min": -5,
      "precip": 0,
      "windKmh": 3,
      "cat": "partly",
      "thunder": false
     },
-    "2026-12-06": {
+    "2026-12-05": {
      "max": -1,
-     "min": -5,
+     "min": -3,
      "precip": 0,
-     "windKmh": 5,
-     "cat": "partly",
+     "windKmh": 7,
+     "cat": "cloudy",
+     "thunder": false
+    },
+    "2026-12-06": {
+     "max": 0,
+     "min": -4,
+     "precip": 0,
+     "windKmh": 6,
+     "cat": "cloudy",
      "thunder": false
     },
     "2026-12-07": {
      "max": 0,
-     "min": -3,
-     "precip": 0,
-     "windKmh": 5,
-     "cat": "cloudy",
+     "min": -2,
+     "precip": 1.8,
+     "windKmh": 6,
+     "cat": "snow",
      "thunder": false
     },
     "2026-12-08": {
-     "max": -1,
+     "max": 0,
      "min": -2,
-     "precip": 0.2,
-     "windKmh": 4,
-     "cat": "cloudy",
+     "precip": 0.8,
+     "windKmh": 9,
+     "cat": "snow",
      "thunder": false
     }
    }
@@ -3262,9 +3262,9 @@
    "daily": {
     "2026-11-30": {
      "max": -3,
-     "min": -5,
+     "min": -4,
      "precip": 0,
-     "windKmh": 18,
+     "windKmh": 15,
      "cat": "cloudy",
      "thunder": false
     },
@@ -3278,58 +3278,58 @@
     },
     "2026-12-02": {
      "max": -3,
-     "min": -11,
+     "min": -10,
      "precip": 0,
      "windKmh": 14,
      "cat": "clear",
      "thunder": false
     },
     "2026-12-03": {
-     "max": 2,
-     "min": -7,
-     "precip": 0.2,
-     "windKmh": 3,
-     "cat": "fair",
+     "max": 0,
+     "min": -6,
+     "precip": 0.9,
+     "windKmh": 5,
+     "cat": "showers",
      "thunder": false
     },
     "2026-12-04": {
-     "max": 3,
-     "min": -5,
-     "precip": 0,
-     "windKmh": 5,
-     "cat": "fair",
-     "thunder": false
-    },
-    "2026-12-05": {
-     "max": 0,
+     "max": 1,
      "min": -5,
      "precip": 0,
      "windKmh": 3,
      "cat": "partly",
      "thunder": false
     },
-    "2026-12-06": {
+    "2026-12-05": {
      "max": -1,
-     "min": -5,
+     "min": -3,
      "precip": 0,
-     "windKmh": 5,
-     "cat": "partly",
+     "windKmh": 7,
+     "cat": "cloudy",
+     "thunder": false
+    },
+    "2026-12-06": {
+     "max": 0,
+     "min": -4,
+     "precip": 0,
+     "windKmh": 6,
+     "cat": "cloudy",
      "thunder": false
     },
     "2026-12-07": {
      "max": 0,
-     "min": -3,
-     "precip": 0,
-     "windKmh": 5,
-     "cat": "cloudy",
+     "min": -2,
+     "precip": 1.8,
+     "windKmh": 6,
+     "cat": "snow",
      "thunder": false
     },
     "2026-12-08": {
-     "max": -1,
+     "max": 0,
      "min": -2,
-     "precip": 0.2,
-     "windKmh": 4,
-     "cat": "cloudy",
+     "precip": 0.8,
+     "windKmh": 9,
+     "cat": "snow",
      "thunder": false
     }
    }
@@ -3343,9 +3343,9 @@
    "daily": {
     "2026-11-30": {
      "max": -3,
-     "min": -5,
+     "min": -4,
      "precip": 0,
-     "windKmh": 18,
+     "windKmh": 15,
      "cat": "cloudy",
      "thunder": false
     },
@@ -3359,58 +3359,58 @@
     },
     "2026-12-02": {
      "max": -3,
-     "min": -11,
+     "min": -10,
      "precip": 0,
      "windKmh": 14,
      "cat": "clear",
      "thunder": false
     },
     "2026-12-03": {
-     "max": 2,
-     "min": -7,
-     "precip": 0.2,
-     "windKmh": 3,
-     "cat": "fair",
+     "max": 0,
+     "min": -6,
+     "precip": 0.9,
+     "windKmh": 5,
+     "cat": "showers",
      "thunder": false
     },
     "2026-12-04": {
-     "max": 3,
-     "min": -5,
-     "precip": 0,
-     "windKmh": 5,
-     "cat": "fair",
-     "thunder": false
-    },
-    "2026-12-05": {
-     "max": 0,
+     "max": 1,
      "min": -5,
      "precip": 0,
      "windKmh": 3,
      "cat": "partly",
      "thunder": false
     },
-    "2026-12-06": {
+    "2026-12-05": {
      "max": -1,
-     "min": -5,
+     "min": -3,
      "precip": 0,
-     "windKmh": 5,
-     "cat": "partly",
+     "windKmh": 7,
+     "cat": "cloudy",
+     "thunder": false
+    },
+    "2026-12-06": {
+     "max": 0,
+     "min": -4,
+     "precip": 0,
+     "windKmh": 6,
+     "cat": "cloudy",
      "thunder": false
     },
     "2026-12-07": {
      "max": 0,
-     "min": -3,
-     "precip": 0,
-     "windKmh": 5,
-     "cat": "cloudy",
+     "min": -2,
+     "precip": 1.8,
+     "windKmh": 6,
+     "cat": "snow",
      "thunder": false
     },
     "2026-12-08": {
-     "max": -1,
+     "max": 0,
      "min": -2,
-     "precip": 0.2,
-     "windKmh": 4,
-     "cat": "cloudy",
+     "precip": 0.8,
+     "windKmh": 9,
+     "cat": "snow",
      "thunder": false
     }
    }
@@ -3423,18 +3423,18 @@
    },
    "daily": {
     "2026-11-30": {
-     "max": -4,
+     "max": -5,
      "min": -6,
      "precip": 0,
-     "windKmh": 15,
+     "windKmh": 12,
      "cat": "fog",
      "thunder": false
     },
     "2026-12-01": {
-     "max": -3,
+     "max": -4,
      "min": -12,
      "precip": 0,
-     "windKmh": 13,
+     "windKmh": 12,
      "cat": "clear",
      "thunder": false
     },
@@ -3442,56 +3442,56 @@
      "max": 0,
      "min": -12,
      "precip": 0,
-     "windKmh": 12,
+     "windKmh": 11,
      "cat": "clear",
      "thunder": false
     },
     "2026-12-03": {
-     "max": 4,
-     "min": -3,
-     "precip": 0.2,
+     "max": 3,
+     "min": -2,
+     "precip": 0.8,
+     "windKmh": 6,
+     "cat": "showers",
+     "thunder": false
+    },
+    "2026-12-04": {
+     "max": 2,
+     "min": -6,
+     "precip": 0,
+     "windKmh": 5,
+     "cat": "cloudy",
+     "thunder": false
+    },
+    "2026-12-05": {
+     "max": 0,
+     "min": -5,
+     "precip": 0,
      "windKmh": 5,
      "cat": "partly",
      "thunder": false
     },
-    "2026-12-04": {
-     "max": 3,
-     "min": -5,
-     "precip": 0,
-     "windKmh": 4,
-     "cat": "fair",
-     "thunder": false
-    },
-    "2026-12-05": {
-     "max": 1,
-     "min": -7,
-     "precip": 0,
-     "windKmh": 2,
-     "cat": "cloudy",
-     "thunder": false
-    },
     "2026-12-06": {
-     "max": 3,
+     "max": 2,
      "min": -5,
-     "precip": 0,
-     "windKmh": 5,
-     "cat": "clear",
+     "precip": 0.1,
+     "windKmh": 6,
+     "cat": "partly",
      "thunder": false
     },
     "2026-12-07": {
      "max": 1,
-     "min": -4,
-     "precip": 0,
+     "min": -3,
+     "precip": 1.8,
      "windKmh": 5,
-     "cat": "cloudy",
+     "cat": "snow",
      "thunder": false
     },
     "2026-12-08": {
-     "max": -2,
-     "min": -4,
-     "precip": 0.1,
-     "windKmh": 4,
-     "cat": "cloudy",
+     "max": -1,
+     "min": -3,
+     "precip": 0.6,
+     "windKmh": 5,
+     "cat": "snow",
      "thunder": false
     }
    }
@@ -3505,74 +3505,74 @@
    "daily": {
     "2026-11-30": {
      "max": -4,
-     "min": -6,
+     "min": -5,
      "precip": 0,
-     "windKmh": 19,
+     "windKmh": 15,
      "cat": "fog",
      "thunder": false
     },
     "2026-12-01": {
-     "max": -3,
+     "max": -4,
      "min": -10,
      "precip": 0,
-     "windKmh": 16,
+     "windKmh": 15,
      "cat": "clear",
      "thunder": false
     },
     "2026-12-02": {
-     "max": -1,
-     "min": -11,
+     "max": 0,
+     "min": -10,
      "precip": 0,
      "windKmh": 14,
      "cat": "clear",
      "thunder": false
     },
     "2026-12-03": {
-     "max": 4,
-     "min": -4,
-     "precip": 0.3,
-     "windKmh": 5,
-     "cat": "partly",
+     "max": 3,
+     "min": -3,
+     "precip": 0.9,
+     "windKmh": 6,
+     "cat": "showers",
      "thunder": false
     },
     "2026-12-04": {
-     "max": 3,
-     "min": -5,
-     "precip": 0,
-     "windKmh": 5,
-     "cat": "fair",
-     "thunder": false
-    },
-    "2026-12-05": {
-     "max": 1,
+     "max": 2,
      "min": -6,
      "precip": 0,
-     "windKmh": 3,
+     "windKmh": 6,
      "cat": "cloudy",
      "thunder": false
     },
-    "2026-12-06": {
-     "max": 3,
-     "min": -6,
+    "2026-12-05": {
+     "max": 0,
+     "min": -4,
      "precip": 0,
-     "windKmh": 5,
-     "cat": "clear",
+     "windKmh": 6,
+     "cat": "partly",
+     "thunder": false
+    },
+    "2026-12-06": {
+     "max": 2,
+     "min": -5,
+     "precip": 0.1,
+     "windKmh": 6,
+     "cat": "partly",
      "thunder": false
     },
     "2026-12-07": {
      "max": 1,
-     "min": -4,
-     "precip": 0,
-     "windKmh": 5,
-     "cat": "cloudy",
+     "min": -2,
+     "precip": 1.4,
+     "windKmh": 6,
+     "cat": "snow",
      "thunder": false
     },
     "2026-12-08": {
-     "max": -1,
+     "max": 0,
      "min": -3,
-     "precip": 0.1,
-     "windKmh": 4,
-     "cat": "cloudy",
+     "precip": 0.6,
+     "windKmh": 6,
+     "cat": "snow",
      "thunder": false
     }
    }
@@ -3586,17 +3586,17 @@
    "daily": {
     "2026-11-30": {
      "max": -3,
-     "min": -5,
+     "min": -4,
      "precip": 0,
-     "windKmh": 13,
+     "windKmh": 11,
      "cat": "cloudy",
      "thunder": false
     },
     "2026-12-01": {
-     "max": -3,
+     "max": -4,
      "min": -10,
      "precip": 0,
-     "windKmh": 11,
+     "windKmh": 12,
      "cat": "clear",
      "thunder": false
     },
@@ -3609,51 +3609,51 @@
      "thunder": false
     },
     "2026-12-03": {
-     "max": 2,
-     "min": -6,
-     "precip": 0.1,
-     "windKmh": 2,
-     "cat": "partly",
+     "max": 1,
+     "min": -5,
+     "precip": 0.8,
+     "windKmh": 5,
+     "cat": "showers",
      "thunder": false
     },
     "2026-12-04": {
-     "max": 3,
+     "max": 1,
      "min": -5,
-     "precip": 0,
-     "windKmh": 2,
-     "cat": "fair",
-     "thunder": false
-    },
-    "2026-12-05": {
-     "max": 0,
-     "min": -6,
      "precip": 0,
      "windKmh": 3,
      "cat": "partly",
      "thunder": false
     },
-    "2026-12-06": {
-     "max": 0,
-     "min": -5,
+    "2026-12-05": {
+     "max": -1,
+     "min": -3,
      "precip": 0,
      "windKmh": 5,
-     "cat": "partly",
+     "cat": "cloudy",
+     "thunder": false
+    },
+    "2026-12-06": {
+     "max": 0,
+     "min": -4,
+     "precip": 0,
+     "windKmh": 7,
+     "cat": "cloudy",
      "thunder": false
     },
     "2026-12-07": {
      "max": 0,
-     "min": -3,
-     "precip": 0,
-     "windKmh": 5,
-     "cat": "cloudy",
+     "min": -2,
+     "precip": 2,
+     "windKmh": 6,
+     "cat": "snow",
      "thunder": false
     },
     "2026-12-08": {
-     "max": -1,
-     "min": -3,
-     "precip": 0.1,
-     "windKmh": 4,
-     "cat": "cloudy",
+     "max": 0,
+     "min": -1,
+     "precip": 0.7,
+     "windKmh": 6,
+     "cat": "snow",
      "thunder": false
     }
    }
@@ -3666,10 +3666,10 @@
    },
    "daily": {
     "2026-11-30": {
-     "max": -5,
-     "min": -8,
+     "max": -6,
+     "min": -7,
      "precip": 0,
-     "windKmh": 19,
+     "windKmh": 15,
      "cat": "fog",
      "thunder": false
     },
@@ -3677,64 +3677,64 @@
      "max": -5,
      "min": -12,
      "precip": 0,
-     "windKmh": 16,
+     "windKmh": 15,
      "cat": "clear",
      "thunder": false
     },
     "2026-12-02": {
      "max": -2,
-     "min": -13,
+     "min": -12,
      "precip": 0,
      "windKmh": 14,
      "cat": "clear",
      "thunder": false
     },
     "2026-12-03": {
-     "max": 3,
-     "min": -6,
-     "precip": 0.3,
-     "windKmh": 5,
-     "cat": "partly",
+     "max": 2,
+     "min": -5,
+     "precip": 0.9,
+     "windKmh": 6,
+     "cat": "showers",
      "thunder": false
     },
     "2026-12-04": {
-     "max": 2,
-     "min": -6,
+     "max": 1,
+     "min": -7,
      "precip": 0,
-     "windKmh": 5,
-     "cat": "fair",
+     "windKmh": 6,
+     "cat": "cloudy",
      "thunder": false
     },
     "2026-12-05": {
      "max": -1,
-     "min": -7,
+     "min": -6,
      "precip": 0,
-     "windKmh": 3,
-     "cat": "cloudy",
+     "windKmh": 6,
+     "cat": "partly",
      "thunder": false
     },
     "2026-12-06": {
      "max": 1,
-     "min": -7,
-     "precip": 0,
-     "windKmh": 5,
-     "cat": "clear",
+     "min": -6,
+     "precip": 0.1,
+     "windKmh": 6,
+     "cat": "partly",
      "thunder": false
     },
     "2026-12-07": {
-     "max": 0,
-     "min": -6,
-     "precip": 0,
-     "windKmh": 5,
-     "cat": "cloudy",
+     "max": -1,
+     "min": -4,
+     "precip": 1.4,
+     "windKmh": 6,
+     "cat": "snow",
      "thunder": false
     },
     "2026-12-08": {
-     "max": -3,
+     "max": -2,
      "min": -5,
-     "precip": 0.1,
-     "windKmh": 4,
-     "cat": "cloudy",
+     "precip": 0.6,
+     "windKmh": 6,
+     "cat": "snow",
      "thunder": false
     }
    }
@@ -3747,16 +3747,16 @@
    },
    "daily": {
     "2026-11-30": {
-     "max": -6,
-     "min": -9,
+     "max": -7,
+     "min": -8,
      "precip": 0,
-     "windKmh": 18,
+     "windKmh": 15,
      "cat": "cloudy",
      "thunder": false
     },
     "2026-12-01": {
-     "max": -7,
-     "min": -14,
+     "max": -8,
+     "min": -13,
      "precip": 0,
      "windKmh": 15,
      "cat": "clear",
@@ -3764,58 +3764,58 @@
     },
     "2026-12-02": {
      "max": -7,
-     "min": -15,
+     "min": -14,
      "precip": 0,
      "windKmh": 14,
      "cat": "clear",
      "thunder": false
     },
     "2026-12-03": {
-     "max": -2,
-     "min": -11,
-     "precip": 0.2,
-     "windKmh": 3,
-     "cat": "fair",
+     "max": -4,
+     "min": -10,
+     "precip": 0.9,
+     "windKmh": 5,
+     "cat": "showers",
      "thunder": false
     },
     "2026-12-04": {
-     "max": -1,
-     "min": -9,
-     "precip": 0,
-     "windKmh": 5,
-     "cat": "fair",
-     "thunder": false
-    },
-    "2026-12-05": {
-     "max": -4,
+     "max": -3,
      "min": -9,
      "precip": 0,
      "windKmh": 3,
      "cat": "partly",
+     "thunder": false
+    },
+    "2026-12-05": {
+     "max": -5,
+     "min": -7,
+     "precip": 0,
+     "windKmh": 7,
+     "cat": "cloudy",
      "thunder": false
     },
     "2026-12-06": {
      "max": -4,
-     "min": -9,
+     "min": -8,
      "precip": 0,
-     "windKmh": 5,
-     "cat": "partly",
+     "windKmh": 6,
+     "cat": "cloudy",
      "thunder": false
     },
     "2026-12-07": {
      "max": -4,
-     "min": -7,
-     "precip": 0,
-     "windKmh": 5,
-     "cat": "cloudy",
+     "min": -6,
+     "precip": 1.8,
+     "windKmh": 6,
+     "cat": "snow",
      "thunder": false
     },
     "2026-12-08": {
-     "max": -5,
+     "max": -4,
      "min": -6,
-     "precip": 0.2,
-     "windKmh": 4,
-     "cat": "cloudy",
+     "precip": 0.8,
+     "windKmh": 9,
+     "cat": "snow",
      "thunder": false
     }
    }
@@ -3829,9 +3829,9 @@
    "daily": {
     "2026-11-30": {
      "max": -3,
-     "min": -5,
+     "min": -4,
      "precip": 0,
-     "windKmh": 18,
+     "windKmh": 15,
      "cat": "cloudy",
      "thunder": false
     },
@@ -3845,58 +3845,58 @@
     },
     "2026-12-02": {
      "max": -3,
-     "min": -11,
+     "min": -10,
      "precip": 0,
      "windKmh": 14,
      "cat": "clear",
      "thunder": false
     },
     "2026-12-03": {
-     "max": 2,
-     "min": -7,
-     "precip": 0.2,
-     "windKmh": 3,
-     "cat": "fair",
+     "max": 0,
+     "min": -6,
+     "precip": 0.9,
+     "windKmh": 5,
+     "cat": "showers",
      "thunder": false
     },
     "2026-12-04": {
-     "max": 3,
-     "min": -5,
-     "precip": 0,
-     "windKmh": 5,
-     "cat": "fair",
-     "thunder": false
-    },
-    "2026-12-05": {
-     "max": 0,
+     "max": 1,
      "min": -5,
      "precip": 0,
      "windKmh": 3,
      "cat": "partly",
      "thunder": false
     },
-    "2026-12-06": {
+    "2026-12-05": {
      "max": -1,
-     "min": -5,
+     "min": -3,
      "precip": 0,
-     "windKmh": 5,
-     "cat": "partly",
+     "windKmh": 7,
+     "cat": "cloudy",
+     "thunder": false
+    },
+    "2026-12-06": {
+     "max": 0,
+     "min": -4,
+     "precip": 0,
+     "windKmh": 6,
+     "cat": "cloudy",
      "thunder": false
     },
     "2026-12-07": {
      "max": 0,
-     "min": -3,
-     "precip": 0,
-     "windKmh": 5,
-     "cat": "cloudy",
+     "min": -2,
+     "precip": 1.8,
+     "windKmh": 6,
+     "cat": "snow",
      "thunder": false
     },
     "2026-12-08": {
-     "max": -1,
+     "max": 0,
      "min": -2,
-     "precip": 0.2,
-     "windKmh": 4,
-     "cat": "cloudy",
+     "precip": 0.8,
+     "windKmh": 9,
+     "cat": "snow",
      "thunder": false
     }
    }
@@ -3909,15 +3909,15 @@
    },
    "daily": {
     "2026-11-30": {
-     "max": -6,
-     "min": -9,
+     "max": -7,
+     "min": -8,
      "precip": 0,
-     "windKmh": 18,
+     "windKmh": 15,
      "cat": "cloudy",
      "thunder": false
     },
     "2026-12-01": {
-     "max": -7,
+     "max": -8,
      "min": -13,
      "precip": 0,
      "windKmh": 15,
@@ -3933,51 +3933,51 @@
      "thunder": false
     },
     "2026-12-03": {
-     "max": -2,
-     "min": -11,
-     "precip": 0.2,
-     "windKmh": 3,
-     "cat": "fair",
+     "max": -3,
+     "min": -10,
+     "precip": 0.9,
+     "windKmh": 5,
+     "cat": "showers",
      "thunder": false
     },
     "2026-12-04": {
-     "max": -1,
-     "min": -9,
-     "precip": 0,
-     "windKmh": 5,
-     "cat": "fair",
-     "thunder": false
-    },
-    "2026-12-05": {
-     "max": -3,
+     "max": -2,
      "min": -9,
      "precip": 0,
      "windKmh": 3,
      "cat": "partly",
+     "thunder": false
+    },
+    "2026-12-05": {
+     "max": -5,
+     "min": -7,
+     "precip": 0,
+     "windKmh": 7,
+     "cat": "cloudy",
      "thunder": false
     },
     "2026-12-06": {
      "max": -4,
-     "min": -9,
+     "min": -8,
      "precip": 0,
-     "windKmh": 5,
-     "cat": "partly",
+     "windKmh": 6,
+     "cat": "cloudy",
      "thunder": false
     },
     "2026-12-07": {
      "max": -4,
-     "min": -7,
-     "precip": 0,
-     "windKmh": 5,
-     "cat": "cloudy",
+     "min": -6,
+     "precip": 1.8,
+     "windKmh": 6,
+     "cat": "snow",
      "thunder": false
     },
     "2026-12-08": {
      "max": -4,
      "min": -6,
-     "precip": 0.2,
-     "windKmh": 4,
-     "cat": "cloudy",
+     "precip": 0.8,
+     "windKmh": 9,
+     "cat": "snow",
      "thunder": false
     }
    }
@@ -3990,18 +3990,18 @@
    },
    "daily": {
     "2026-11-30": {
-     "max": -4,
+     "max": -5,
      "min": -6,
      "precip": 0,
-     "windKmh": 15,
+     "windKmh": 12,
      "cat": "fog",
      "thunder": false
     },
     "2026-12-01": {
-     "max": -3,
+     "max": -4,
      "min": -12,
      "precip": 0,
-     "windKmh": 13,
+     "windKmh": 12,
      "cat": "clear",
      "thunder": false
     },
@@ -4009,56 +4009,56 @@
      "max": 0,
      "min": -12,
      "precip": 0,
-     "windKmh": 12,
+     "windKmh": 11,
      "cat": "clear",
      "thunder": false
     },
     "2026-12-03": {
-     "max": 4,
-     "min": -3,
-     "precip": 0.2,
+     "max": 3,
+     "min": -2,
+     "precip": 0.8,
+     "windKmh": 6,
+     "cat": "showers",
+     "thunder": false
+    },
+    "2026-12-04": {
+     "max": 2,
+     "min": -6,
+     "precip": 0,
+     "windKmh": 5,
+     "cat": "cloudy",
+     "thunder": false
+    },
+    "2026-12-05": {
+     "max": 0,
+     "min": -5,
+     "precip": 0,
      "windKmh": 5,
      "cat": "partly",
      "thunder": false
     },
-    "2026-12-04": {
-     "max": 3,
-     "min": -5,
-     "precip": 0,
-     "windKmh": 4,
-     "cat": "fair",
-     "thunder": false
-    },
-    "2026-12-05": {
-     "max": 1,
-     "min": -7,
-     "precip": 0,
-     "windKmh": 2,
-     "cat": "cloudy",
-     "thunder": false
-    },
     "2026-12-06": {
-     "max": 3,
+     "max": 2,
      "min": -5,
-     "precip": 0,
-     "windKmh": 5,
-     "cat": "clear",
+     "precip": 0.1,
+     "windKmh": 6,
+     "cat": "partly",
      "thunder": false
     },
     "2026-12-07": {
      "max": 1,
-     "min": -4,
-     "precip": 0,
+     "min": -3,
+     "precip": 1.8,
      "windKmh": 5,
-     "cat": "cloudy",
+     "cat": "snow",
      "thunder": false
     },
     "2026-12-08": {
-     "max": -2,
-     "min": -4,
-     "precip": 0.1,
-     "windKmh": 4,
-     "cat": "cloudy",
+     "max": -1,
+     "min": -3,
+     "precip": 0.6,
+     "windKmh": 5,
+     "cat": "snow",
      "thunder": false
     }
    }
@@ -4071,40 +4071,40 @@
    },
    "daily": {
     "2026-11-30": {
-     "max": -1,
-     "min": -4,
+     "max": -2,
+     "min": -3,
      "precip": 0,
-     "windKmh": 28,
+     "windKmh": 26,
      "cat": "cloudy",
      "thunder": false
     },
     "2026-12-01": {
      "max": -2,
-     "min": -6,
+     "min": -7,
      "precip": 0,
-     "windKmh": 24,
+     "windKmh": 23,
      "cat": "clear",
      "thunder": false
     },
     "2026-12-02": {
-     "max": -2,
+     "max": -3,
      "min": -8,
      "precip": 0,
-     "windKmh": 20,
+     "windKmh": 21,
      "cat": "clear",
      "thunder": false
     },
     "2026-12-03": {
-     "max": 3,
-     "min": -7,
-     "precip": 0.2,
-     "windKmh": 5,
-     "cat": "clear",
+     "max": 2,
+     "min": -6,
+     "precip": 1.2,
+     "windKmh": 10,
+     "cat": "showers",
      "thunder": false
     },
     "2026-12-04": {
-     "max": 2,
-     "min": -1,
+     "max": 3,
+     "min": -2,
      "precip": 0,
      "windKmh": 8,
      "cat": "cloudy",
@@ -4112,34 +4112,34 @@
     },
     "2026-12-05": {
      "max": 0,
-     "min": -1,
+     "min": -2,
      "precip": 0,
-     "windKmh": 5,
+     "windKmh": 8,
      "cat": "cloudy",
      "thunder": false
     },
     "2026-12-06": {
      "max": -1,
-     "min": -4,
-     "precip": 0,
-     "windKmh": 8,
+     "min": -3,
+     "precip": 0.1,
+     "windKmh": 9,
      "cat": "cloudy",
      "thunder": false
     },
     "2026-12-07": {
      "max": 0,
-     "min": -3,
-     "precip": 0,
+     "min": -1,
+     "precip": 0.4,
      "windKmh": 8,
      "cat": "cloudy",
      "thunder": false
     },
     "2026-12-08": {
-     "max": 0,
+     "max": 2,
      "min": -1,
-     "precip": 0.2,
-     "windKmh": 6,
-     "cat": "cloudy",
+     "precip": 1.1,
+     "windKmh": 9,
+     "cat": "snow",
      "thunder": false
     }
    }
@@ -4152,18 +4152,18 @@
    },
    "daily": {
     "2026-11-30": {
-     "max": -2,
+     "max": -3,
      "min": -5,
      "precip": 0,
-     "windKmh": 28,
+     "windKmh": 26,
      "cat": "cloudy",
      "thunder": false
     },
     "2026-12-01": {
-     "max": -3,
+     "max": -4,
      "min": -8,
      "precip": 0,
-     "windKmh": 24,
+     "windKmh": 23,
      "cat": "clear",
      "thunder": false
     },
@@ -4171,20 +4171,20 @@
      "max": -4,
      "min": -9,
      "precip": 0,
-     "windKmh": 20,
+     "windKmh": 21,
      "cat": "clear",
      "thunder": false
     },
     "2026-12-03": {
-     "max": 1,
-     "min": -9,
-     "precip": 0.2,
-     "windKmh": 5,
-     "cat": "clear",
+     "max": 0,
+     "min": -7,
+     "precip": 1.2,
+     "windKmh": 10,
+     "cat": "showers",
      "thunder": false
     },
     "2026-12-04": {
-     "max": 0,
+     "max": 1,
      "min": -3,
      "precip": 0,
      "windKmh": 8,
@@ -4192,35 +4192,35 @@
      "thunder": false
     },
     "2026-12-05": {
-     "max": -1,
-     "min": -3,
-     "precip": 0,
-     "windKmh": 5,
-     "cat": "cloudy",
-     "thunder": false
-    },
-    "2026-12-06": {
-     "max": -3,
-     "min": -6,
-     "precip": 0,
-     "windKmh": 8,
-     "cat": "cloudy",
-     "thunder": false
-    },
-    "2026-12-07": {
-     "max": -1,
+     "max": -2,
      "min": -4,
      "precip": 0,
      "windKmh": 8,
      "cat": "cloudy",
      "thunder": false
     },
-    "2026-12-08": {
+    "2026-12-06": {
+     "max": -2,
+     "min": -5,
+     "precip": 0.1,
+     "windKmh": 9,
+     "cat": "cloudy",
+     "thunder": false
+    },
+    "2026-12-07": {
      "max": -1,
      "min": -3,
-     "precip": 0.2,
-     "windKmh": 6,
+     "precip": 0.4,
+     "windKmh": 8,
      "cat": "cloudy",
+     "thunder": false
+    },
+    "2026-12-08": {
+     "max": 0,
+     "min": -3,
+     "precip": 1.1,
+     "windKmh": 9,
+     "cat": "snow",
      "thunder": false
     }
    }
@@ -4234,17 +4234,17 @@
    "daily": {
     "2026-11-30": {
      "max": 0,
-     "min": -3,
+     "min": -2,
      "precip": 0,
-     "windKmh": 14,
+     "windKmh": 13,
      "cat": "cloudy",
      "thunder": false
     },
     "2026-12-01": {
-     "max": -1,
-     "min": -7,
+     "max": -2,
+     "min": -6,
      "precip": 0,
-     "windKmh": 12,
+     "windKmh": 13,
      "cat": "clear",
      "thunder": false
     },
@@ -4257,50 +4257,50 @@
      "thunder": false
     },
     "2026-12-03": {
-     "max": 1,
-     "min": -7,
-     "precip": 0,
-     "windKmh": 3,
-     "cat": "fair",
+     "max": -1,
+     "min": -6,
+     "precip": 1.6,
+     "windKmh": 4,
+     "cat": "showers",
      "thunder": false
     },
     "2026-12-04": {
-     "max": 3,
-     "min": -3,
+     "max": 0,
+     "min": -1,
      "precip": 0,
      "windKmh": 4,
-     "cat": "fair",
+     "cat": "cloudy",
      "thunder": false
     },
     "2026-12-05": {
      "max": 0,
-     "min": -2,
-     "precip": 0,
-     "windKmh": 6,
-     "cat": "cloudy",
-     "thunder": false
-    },
-    "2026-12-06": {
-     "max": 0,
-     "min": -3,
-     "precip": 0,
-     "windKmh": 7,
-     "cat": "cloudy",
-     "thunder": false
-    },
-    "2026-12-07": {
-     "max": 0,
-     "min": -2,
+     "min": -1,
      "precip": 0,
      "windKmh": 5,
      "cat": "cloudy",
      "thunder": false
     },
+    "2026-12-06": {
+     "max": 1,
+     "min": -2,
+     "precip": 0,
+     "windKmh": 9,
+     "cat": "cloudy",
+     "thunder": false
+    },
+    "2026-12-07": {
+     "max": 2,
+     "min": -1,
+     "precip": 2,
+     "windKmh": 5,
+     "cat": "snow",
+     "thunder": false
+    },
     "2026-12-08": {
      "max": 1,
-     "min": -1,
-     "precip": 0.1,
-     "windKmh": 3,
+     "min": 0,
+     "precip": 0.2,
+     "windKmh": 10,
      "cat": "cloudy",
      "thunder": false
     }
@@ -4317,7 +4317,7 @@
      "max": -2,
      "min": -4,
      "precip": 0,
-     "windKmh": 18,
+     "windKmh": 15,
      "cat": "cloudy",
      "thunder": false
     },
@@ -4338,51 +4338,51 @@
      "thunder": false
     },
     "2026-12-03": {
-     "max": 3,
-     "min": -6,
-     "precip": 0.2,
-     "windKmh": 3,
-     "cat": "fair",
+     "max": 1,
+     "min": -5,
+     "precip": 0.9,
+     "windKmh": 5,
+     "cat": "showers",
      "thunder": false
     },
     "2026-12-04": {
-     "max": 4,
-     "min": -4,
-     "precip": 0,
-     "windKmh": 5,
-     "cat": "fair",
-     "thunder": false
-    },
-    "2026-12-05": {
-     "max": 1,
+     "max": 2,
      "min": -4,
      "precip": 0,
      "windKmh": 3,
      "cat": "partly",
      "thunder": false
     },
-    "2026-12-06": {
+    "2026-12-05": {
      "max": 0,
-     "min": -5,
+     "min": -3,
      "precip": 0,
-     "windKmh": 5,
-     "cat": "partly",
+     "windKmh": 7,
+     "cat": "cloudy",
+     "thunder": false
+    },
+    "2026-12-06": {
+     "max": 1,
+     "min": -3,
+     "precip": 0,
+     "windKmh": 6,
+     "cat": "cloudy",
      "thunder": false
     },
     "2026-12-07": {
      "max": 1,
-     "min": -3,
-     "precip": 0,
-     "windKmh": 5,
-     "cat": "cloudy",
+     "min": -2,
+     "precip": 1.8,
+     "windKmh": 6,
+     "cat": "snow",
      "thunder": false
     },
     "2026-12-08": {
-     "max": 0,
-     "min": -2,
-     "precip": 0.2,
-     "windKmh": 4,
-     "cat": "cloudy",
+     "max": 1,
+     "min": -1,
+     "precip": 0.8,
+     "windKmh": 9,
+     "cat": "snow",
      "thunder": false
     }
    }
