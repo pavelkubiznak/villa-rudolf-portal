@@ -1,5 +1,7 @@
 # Villa Rudolf – portal
 
+> 📋 **Kde co je a co je další krok: [`PLAN.md`](PLAN.md)**
+
 Datový sklad pro systém Villy Rudolf (Svoboda nad Úpou, Krkonoše) a demo průvodce pro hosty.
 Žádný build, žádný framework, žádné npm závislosti. Veřejné repo, GitHub Pages:
 `https://pavelkubiznak.github.io/villa-rudolf-portal/`.
